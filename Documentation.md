@@ -55,7 +55,7 @@ Pastes an image on another. You can specify the left top location to paste.
 # Expressions
 ## Color
 ```hs
-[(image|img)] colo[u]r (0¦%-color%|1¦[hex] %-string%|2¦[rgb] [\(]%-number%, %-number%, %-number%[\)])[[,] [with] ((opacity|transparency) %-number% [percent]|%-number% [percent] (opacity|transparency)))]
+[(image|img)] colo[u]r (0¦%color%|1¦[hex] %string%|2¦[rgb] [\(]%number%, %number%, %number%[\)])[[,] [with] ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency)))]
 
 %color% with ((opacity|transparency) %-number% [percent]|%-number% [percent] (opacity|transparency))
 ```
