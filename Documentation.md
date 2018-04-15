@@ -47,7 +47,7 @@ Resizes an image to specified width and height using the specified algorithm.
 <br>**1:** Use the Area Averaging image scaling algorithm.
 <br>**2:** Use the default image-scaling algorithm.
 <br>**3:** Choose an image-scaling algorithm that gives higher priority to scaling speed than smoothness of the scaled image.
-<br>**4:** Use the image scaling algorithm embodied in the ReplicateScaleFilter class.
+<br>**4:** Use the image scaling algorithm embodied in the [ReplicateScaleFilter](https://docs.oracle.com/javase/7/docs/api/java/awt/image/ReplicateScaleFilter.html) class.
 <br>**5:** Choose an image-scaling algorithm that gives higher priority to image smoothness than scaling speed.
 
 If you don't enter the algorithm or enter it wrong it will use the default one.
