@@ -26,7 +26,7 @@ Saves an image to a file.
 (create|generate) [a[n]] [(image|img)] (text|string) [(with (id|name)|named)] %text% [[and] with text %text%]
 ```
 Creates a text to write on an image with the specified ID and optional text.
-You can set properties (like font, underline, background color) of this text using the [Text Property](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-text-property) expressions.
+You can set properties (like font, underline, background color) of this text using the [Image Text Property](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-text-property) expressions.
 
 ## Write Text
 ```hs
