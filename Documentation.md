@@ -67,6 +67,14 @@ Returns a part of the image between specified locations.
 Pastes an image on another. You can specify the **upper** left corner location of the image to paste.
 <br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
 
+---
+## Draw Line
+```hs
+ draw [a] line on [(image|img)] %image% [with width %number%][[( and|,)] [with] %object%] (0¦from [location] %number%( and|,) %number% to [location] %number%( and|,) %number%|1¦between locations %number%( and|,) %number% and %number%( and|,) %number%) [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+```
+Draws a line with specifed color and width on an image.
+<br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
+
 # Expressions
 ## Color
 ```hs
