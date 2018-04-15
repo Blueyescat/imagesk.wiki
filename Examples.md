@@ -10,7 +10,7 @@ resize {_image} to width ({_width} / 2) and height ({_height} / 2) using algorit
 save {_a2} to "algrotihm-2.png"
 save {_a5} to "algrotihm-5.png"
 ```
-Gets an image from an URL and resizes it to half-size using two algorithm.
+Gets an image from an URL and resizes it to half-sizes using two different algorithms.
 <br>Want to see differences between the algortihms? [Base Image](http://i.hizliresim.com/8YjB0k.jpg) - [Algorithm 2](http://i.hizliresim.com/JQj1dE.png) - [Algorithm 5](http://i.hizliresim.com/OojgJ3.png)
 
 ---
