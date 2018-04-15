@@ -26,7 +26,7 @@ Saves an image to a file.
 (create|generate) [a[n]] [(image|img)] (text|string) [(with (id|name)|named)] %text% [[and] with text %text%]
 ```
 Creates a text to write on an image with the specified ID and optional text.
-You can set properties (like font, underline, background color) of this text using the Text Property expressions.
+You can set properties (like font, underline, background color) of this text using the [Text Property](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-text-property) expressions.
 
 ## Write Text
 ```hs
@@ -82,7 +82,7 @@ Gets color object from input Skript color, RGB code or HEX code and with optiona
 [the] (0¦width|1¦height) of %image%
 %image%'[s] (0¦width|1¦height)
 ```
-Returns the width or height of an image. You can't set this, you have to use the Resize Image effect so you can specify what algorithm will be used to resize.
+Returns the width or height of an image. You can't set this, you have to use the [Resize Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#resize-image) effect so you can specify what algorithm will be used to resize.
 
 ---
 ## Pixel Color
