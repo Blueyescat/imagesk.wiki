@@ -12,3 +12,5 @@ save {_a5} to "algrotihm-5.png"
 ```
 Gets an image from an URL and resizes it to half-size using two algorithm.
 <br>Want to see differences between the algortihms? [Base Image](http://i.hizliresim.com/8YjB0k.jpg) - [Algorithm 2](http://i.hizliresim.com/JQj1dE.png) - [Algorithm 5](http://i.hizliresim.com/OojgJ3.png)
+
+---
