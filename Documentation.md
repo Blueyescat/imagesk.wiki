@@ -9,7 +9,7 @@ If you don't enter the background color it will create an empty transparent imag
 ---
 ## Get Image
 ```hs
-get [the] (image|img) (of|from) (0¦url %url%|1¦file %path%|2¦base[ ]64 %string%) [and] (store|save) [[the] result] (in|to) [variable] %variable%
+get [the] (image|img) (of|from) (0¦url %url%|1¦file %path%|2¦base[ ]64 %text%) [and] (store|save) [[the] result] (in|to) [variable] %variable%
 ```
 Gets image from an URL, a file or a base64 code and stores the image in the given variable.
 
@@ -19,6 +19,21 @@ Gets image from an URL, a file or a base64 code and stores the image in the give
 (save|write) [(image|img)] %image% to [file] %path%
 ```
 Saves an image to a file.
+
+---
+## Create Image Text
+```hs
+(create|generate) [a[n]] [(image|img)] (text|string) [(with (id|name)|named)] %text% [[and] with text %text%]
+```
+Creates a text to write on an image with the specified ID and optional text.
+You can set properties (like font, underline, background color) of this text using the Text Property expressions.
+
+## Write Text
+```hs
+(write|draw) [[(image|img)] (text|string) [(with (id|name)|named)]] %text% (on|to) [(image|img)] %image% [at [location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+```
+Writes a pre-created text on an image. You can specify the **lower** left corner location of the text to write.
+<br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
 
 ---
 ## Resize Image
@@ -49,13 +64,13 @@ Returns a part of the image between specified locations.
 ```hs
 (draw|merge|paste) [(image|img)] %image% (on|with) [image] %image% [at [location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
-Pastes an image on another. You can specify the left top location to paste.
+Pastes an image on another. You can specify the **upper** left corner location of the image to paste.
 <br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
 
 # Expressions
 ## Color
 ```hs
-[(image|img)] colo[u]r (0¦%color%|1¦[hex] %string%|2¦[rgb] [\(]%number%, %number%, %number%[\)])[[,] [with] ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency)))]
+[(image|img)] colo[u]r (0¦%color%|1¦[hex] %text%|2¦[rgb] [\(]%number%, %number%, %number%[\)])[[,] [with] ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency)))]
 
 %color% with ((opacity|transparency) %-number% [percent]|%-number% [percent] (opacity|transparency))
 ```
@@ -84,4 +99,37 @@ Returns the color of a specified pixel on a image, can be set or deleted. Deleti
 %image/color%'[s] (opacity|transparency)
 ```
 Opacity of an image doesn't return anything, but can be set.
-Opacity of a color returns a percentage (as a number) also can be set.
+<br>Opacity of a color returns percentage (as a number) also can be set.
+
+---
+## Image Text Property
+```hs
+(text|string) of [[(image|img)] (text|string)] %text%
+font[[( |-)]family] of [[(image|img)] (text|string)] %text%
+#Changers: set and reset (text)
+
+(0¦bold|1¦italic|2¦underline[d]|3¦strikethrough) [state] of [[(image|img)] (text|string)] %text%
+#Changers: set and reset (boolean)
+
+size of [[(image|img)] (text|string)] %text%
+#Changers: set and reset (number)
+
+[foreground] colo[u]r of [[(image|img)] (text|string)] %text%
+background colo[u]r of [[(image|img)] (text|string)] %text%
+#Changers: set and reset (image color)
+```
+Sets properties of a pre-created image text with ID.
+
+---
+## Image Text With ID
+```hs
+[the] [(image|img)] (text|string) [(with (id|name)|named)] %text%
+```
+Can be deleted.
+
+---
+## All Image Texts
+```hs
+[(all [[of] the]|the)] [(image|img)] (text|string)[s]
+```
+Can be deleted.
