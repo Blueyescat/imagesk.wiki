@@ -74,6 +74,13 @@ draw [a] line [(with (flat cap|square edge[s]))] on [(image|img)] %image% [with 
 ```
 Draws a line with specifed color and width on an image. By default, the line edges will be curved. If you want to make it square, enter the ``[(with (flat cap|square edge[s]))]`` part too.
 <br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
+---
+## Draw Oval
+```hs
+draw [a[n]] oval on [(image|img)] %image% with (width %number%[( and|,)] [with] height %number%|height %number%[( and|,)] [with] width %number%) [at [[center] location] %number%( and|,) %number%][[( and|,)] [with] %object%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+```
+Draws an oval with specifed width, height and color on an image. The location means center location of the oval.
+<br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
 
 # Expressions
 ## Color
