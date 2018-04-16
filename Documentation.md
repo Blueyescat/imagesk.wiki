@@ -78,9 +78,9 @@ Draws a line with specifed color and width on an image. By default, the line edg
 ---
 ## Draw Oval
 ```hs
-draw [a[n]] oval on [(image|img)] %image% with (0¦(width [radius]|vertical radius) %number%[( and|,)] [with] (height [radius]|horizontal radius) %number%|1¦(height [radius]|horizontal radius) %number%[( and|,)] [with] (width [radius]|vertical radius) %number%) [at [[center] location] %number%( and|,) %number%][[( and|,)] [with] %object%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+draw [a[n]] oval [(outline [with width %-number%])] on [(image|img)] %image% with (0¦(width [radius]|vertical radius) %number%[( and|,)] [with] (height [radius]|horizontal radius) %number%|1¦(height [radius]|horizontal radius) %number%[( and|,)] [with] (width [radius]|vertical radius) %number%) [at [[center] location] %number%( and|,) %number%][[( and|,)] [with] %object%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
-Draws an oval with specified vertical radius, horizontal radius and color on an image. The location means center location of the oval.
+Draws an oval or just an oval outline with specified vertical radius, horizontal radius and color on an image. The location means center location of the oval.
 <br>For example if you make the vertical radius 200 then the width of the oval will ve 400.
 <br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
 <br>If you want to draw a circle, you can just make the width and height the same.
