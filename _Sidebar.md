@@ -1,5 +1,5 @@
 ## Documentation
-### Effects
+### [Effects](https://github.com/Blueyescat/image.sk/wiki/Documentation#effects)
 1. [Create Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#create-image)
 1. [Get Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#get-image)
 1. [Save Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#save-image)
@@ -9,7 +9,7 @@
 1. [Get Image Part](https://github.com/Blueyescat/image.sk/wiki/Documentation#get-image-part)
 1. [Draw Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-image)
 1. [Draw Line](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-line)
-### Expressions
+### [Expressions](https://github.com/Blueyescat/image.sk/wiki/Documentation#expressions)
 1. [Color](https://github.com/Blueyescat/image.sk/wiki/Documentation#color)
 1. [Image Width/Height](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-widthheight)
 1. [Pixel Color](https://github.com/Blueyescat/image.sk/wiki/Documentation#pixel-color)
