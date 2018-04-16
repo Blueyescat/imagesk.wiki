@@ -72,7 +72,7 @@ Pastes an image on another. You can specify the **upper** left corner location o
 ```hs
 draw [a] line [(with (flat cap|square edge[s]))] on [(image|img)] %image% [with width %number%][[( and|,)] [with] %object%] (from [location] %number%( and|,) %number% to [location] %number%( and|,) %number%|between locations %number%( and|,) %number% and %number%( and|,) %number%) [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
-Draws a line with specifed color and width on an image. By default, the line edges will be curved. If you want to make it square, write ``[(with (flat cap|square edge[s]))]`` part.
+Draws a line with specifed color and width on an image. By default, the line edges will be curved. If you want to make it square, enter the ``[(with (flat cap|square edge[s]))]`` part too.
 <br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
 
 # Expressions
