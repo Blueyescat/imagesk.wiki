@@ -1,7 +1,7 @@
 # Effects
 ## Create Image
 ```hs
-create [a[n]] [new] image with (0¦width %number%[( and|,)] [with] height %number%|1¦height %number%[( and|,)] [with] width %number%)[[( and|,)] [with] b[ack]g[round] %color%] [and] (store|save) [[the] result] (in|to) [variable] %variable%
+create [a[n]] [new] image with (width %number%[( and|,)] [with] height %number%|height %number%[( and|,)] [with] width %number%)[[( and|,)] [with] b[ack]g[round] %color%] [and] (store|save) [[the] result] (in|to) [variable] %variable%
 ```
 Creates an image with specified width, height and background color and stores the image in the given variable.
 If you don't enter the background color it will create an empty transparent image.
@@ -9,7 +9,7 @@ If you don't enter the background color it will create an empty transparent imag
 ---
 ## Get Image
 ```hs
-get [the] (image|img) (of|from) (0¦url %url%|1¦file %path%|2¦base[ ]64 %text%) [and] (store|save) [[the] result] (in|to) [variable] %variable%
+get [the] (image|img) (of|from) (url %url%|file %path%|base[ ]64 %text%) [and] (store|save) [[the] result] (in|to) [variable] %variable%
 ```
 Gets image from an URL, a file or a base64 code and stores the image in the given variable.
 
@@ -38,7 +38,7 @@ Writes a pre-created text on an image. You can specify the **lower** left corner
 ---
 ## Resize Image
 ```hs
-resize [(image|img)] %image% to [sizes] (0¦width %number%[( and|,)] height %number%|1¦height %number%[( and|,)] width %number%) [(with|using) algorithm %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+resize [(image|img)] %image% to [sizes] (width %number%[( and|,)] height %number%|height %number%[( and|,)] width %number%) [(with|using) algorithm %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
 Resizes an image to specified width and height using the specified algorithm.
 <br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
@@ -55,7 +55,7 @@ If you don't enter the algorithm or enter it wrong it will use the default one.
 ---
 ## Get Image Part
 ```hs
-(get|extract) part of [(image|img)] %image% (0¦from [location] %number%( and|,) %number% to [location] %number%( and|,) %number%|1¦between locations %number%( and|,) %number% and %number%( and|,) %number%) [and] (store|save) [[the] result] (in|to) [variable] %variable%
+(get|extract) part of [(image|img)] %image% (from [location] %number%( and|,) %number% to [location] %number%( and|,) %number%|between locations %number%( and|,) %number% and %number%( and|,) %number%) [and] (store|save) [[the] result] (in|to) [variable] %variable%
 ```
 Returns a part of the image between specified locations.
 
@@ -70,25 +70,25 @@ Pastes an image on another. You can specify the **upper** left corner location o
 ---
 ## Draw Line
 ```hs
-draw [a] line on [(image|img)] %image% [with width %number%][[( and|,)] [with] %object%] (0¦from [location] %number%( and|,) %number% to [location] %number%( and|,) %number%|1¦between locations %number%( and|,) %number% and %number%( and|,) %number%) [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+draw [a] line [(with (flat cap|square edge[s]))] on [(image|img)] %image% [with width %number%][[( and|,)] [with] %object%] (from [location] %number%( and|,) %number% to [location] %number%( and|,) %number%|between locations %number%( and|,) %number% and %number%( and|,) %number%) [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
-Draws a line with specifed color and width on an image.
+Draws a line with specifed color and width on an image. By default, the line edges will be curved. If you want to make it square, write ``[(with (flat cap|square edge[s]))]`` part.
 <br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
 
 # Expressions
 ## Color
 ```hs
-[(image|img)] colo[u]r (0¦%color%|1¦[hex] %text%|2¦[rgb] [\(]%number%, %number%, %number%[\)])[[,] [with] ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency)))]
+[(image|img)] colo[u]r (%color%|[hex] %text%|[rgb] [\(]%number%, %number%, %number%[\)])[[,] [with] ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency)))]
 
-%color% with ((opacity|transparency) %-number% [percent]|%-number% [percent] (opacity|transparency))
+%color% with ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency))
 ```
 Gets color object from input Skript color, RGB code or HEX code and with optional opacity.
 
 ---
 ## Image Width/Height
 ```hs
-[the] (0¦width|1¦height) of %image%
-%image%'[s] (0¦width|1¦height)
+[the] (width|height) of %image%
+%image%'[s] (width|height)
 ```
 Returns the width or height of an image. You can't set this, you have to use the [Resize Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#resize-image) effect so you can specify what algorithm will be used to resize.
 
@@ -116,7 +116,7 @@ Opacity of an image doesn't return anything, but can be set.
 font[[( |-)]family] of [[(image|img)] (text|string)] %text%
 #Changers: set and reset (text)
 
-(0¦bold|1¦italic|2¦underline[d]|3¦strikethrough) [state] of [[(image|img)] (text|string)] %text%
+(bold|italic|underline[d]|strikethrough) [state] of [[(image|img)] (text|string)] %text%
 #Changers: set and reset (boolean)
 
 size of [[(image|img)] (text|string)] %text%
