@@ -81,6 +81,7 @@ draw [a[n]] oval on [(image|img)] %image% with (width %number%[( and|,)] [with] 
 ```
 Draws an oval with specifed width, height and color on an image. The location means center location of the oval.
 <br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
+<br>If you want to draw a circle, you can just make the width and height the same.
 
 # Expressions
 ## Color
