@@ -165,6 +165,6 @@ Can be deleted.
 ---
 ## All Image Texts
 ```hs
-[(all [[of] the]|the)] [(image|img)] (text|string)[s]
+[(all [[of] the]|the)] [(image|img)] (text|string)s
 ```
 Can be deleted.
