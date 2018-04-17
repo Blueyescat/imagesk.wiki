@@ -70,7 +70,7 @@ Pastes an image on another. You can specify the **upper** left corner location o
 ---
 ## Draw Line
 ```hs
-draw [a] line [(with (flat cap|square edge[s]))] on [(image|img)] %image% [with width %number%][[( and|,)] [with] %object%] (from [location] %number%( and|,) %number% to [location] %number%( and|,) %number%|between locations %number%( and|,) %number% and %number%( and|,) %number%) [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+draw [a] line [(with ((flat|square) (cap|edge[s])))] on [(image|img)] %image% [with width %number%][[( and|,)] [with] %object%] (from [location] %number%( and|,) %number% to [location] %number%( and|,) %number%|between locations %number%( and|,) %number% and %number%( and|,) %number%) [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
 Draws a line with specifed color and width on an image. By default, the line edges will be curved. If you want to make it square, enter the ``[(with (flat cap|square edge[s]))]`` part too.
 <br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
@@ -78,12 +78,29 @@ Draws a line with specifed color and width on an image. By default, the line edg
 ---
 ## Draw Oval
 ```hs
-draw [a[n]] oval [(outline [with width %number%])] on [(image|img)] %image% with (0¦(width [radius]|vertical radius) %number%[( and|,)] [with] (height [radius]|horizontal radius) %number%|1¦(height [radius]|horizontal radius) %number%[( and|,)] [with] (width [radius]|vertical radius) %number%) [at [[center] location] %number%( and|,) %number%][[( and|,)] [with] %object%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+draw [a[n]] oval [(outline [with width %number%])] on [(image|img)] %image% with ((width [radius]|vertical radius) %number%[( and|,)] [with] (height [radius]|horizontal radius) %number%|(height [radius]|horizontal radius) %number%[( and|,)] [with] (width [radius]|vertical radius) %number%)[[( and|,)] [with] %object%] [at [[center] location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
 Draws an oval or just an oval outline with specified vertical radius, horizontal radius and color on an image. The location means center location of the oval.
 <br>For example if you make the vertical radius 200 then the width of the oval will ve 400.
 <br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
 <br>If you want to draw a circle, you can just make the width and height the same.
+
+---
+## Draw Polygon
+```hs
+draw a polygon [(outline [(with ((flat|square) (cap|(edge|corner)[s])))] [with width %number%])][[( and|,)] with %object%] on [(image|img)] %image% ((between|at)|using) ([corner] locations|vertices|vertexes|points) %numbers% [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+```
+Draws an polygon or just its outline using specified corner locations and color on an image. 
+<br>**Note:** Input corner locations will be seperated two by two, for example if you enter **`5, 10, 15, 20, 25, 30`* this will make the polygon corners **`5, 10`**, **`15, 20`** and **`25, 30`**. Yeah, the syntax might look confusing. You can use brackets to make the syntax look better. Example: **`(5 and 10), (15 and 20) and (25 and 30)`**
+<br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
+
+<details><summary>Example</summary><p>
+ 
+```vb
+draw a polygon outline with width 12 and with color blue on {_image} between corner locations (10 and 10), (512 and 256), (30 and 65) and (30 and 400)
+```
+ 
+</p></details>
 
 # Expressions
 ## Color
