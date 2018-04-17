@@ -10,6 +10,7 @@
 1. [Draw Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-image)
 1. [Draw Line](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-line)
 1. [Draw Oval](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-oval)
+1. [Draw Polygon](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-polygon)
 ### Expressions
 1. [Color](https://github.com/Blueyescat/image.sk/wiki/Documentation#color)
 1. [Image Width/Height](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-widthheight)
