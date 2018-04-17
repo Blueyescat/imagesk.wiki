@@ -1,3 +1,5 @@
+**Note:** Pixel locations in this script starts from 1.
+
 # Effects
 ## Create Image
 ```hs
