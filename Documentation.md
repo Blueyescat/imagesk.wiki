@@ -1,4 +1,4 @@
-**Note:** Pixel coordinates in this script starts from 1.
+**Note:** Pixel coordinates in this script start from 1.
 
 # Effects
 ## Create Image
