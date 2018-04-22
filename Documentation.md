@@ -122,7 +122,7 @@ You should know what is bucket filling already. [Take this as an example.](https
 
 %color% with ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency))
 ```
-Gets color object from input Skript color, RGB or HEX code and with optional opacity.
+Gets image color from input Skript color, RGB or HEX code and with optional opacity.
 
 ---
 ## Image Width/Height
