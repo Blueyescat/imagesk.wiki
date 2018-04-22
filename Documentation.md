@@ -28,7 +28,8 @@ Saves an image to a file.
 (create|generate) [a[n]] [(image|img)] (text|string) [(with (id|name)|named)] %text% [[and] with text %text%]
 ```
 Creates a text to write on an image with the specified ID and optional text.
-You can set properties (like font, underline, background color) of this text using the [Image Text Property](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-text-property) expressions.
+<br>To create a new line you can use `\n` or `%nl%` expression from [SkQuery](https://forums.skunity.com/resources/unofficial-skquery-fork-1-6-1-12.68).
+<br>You can set properties (like font, underline, background color) of this text using the [Image Text Property](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-text-property) expressions.
 
 ## Write Text
 ```hs
@@ -164,7 +165,7 @@ background colo[u]r of [[(image|img)] (text|string)] %text%
 #Changers: set and reset (image color)
 ```
 Sets properties of a pre-created image text with ID.
-
+<br>To create a new line on the text you can use `\n` or `%nl%` expression from [SkQuery](https://forums.skunity.com/resources/unofficial-skquery-fork-1-6-1-12.68).
 ---
 ## Image Text With ID
 ```hs
