@@ -117,12 +117,12 @@ You should know what is bucket filling already. [Take this as an example.](https
 ## Color
 ```hs
 [(image|img)] colo[u]r %color%[[,] [with] ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency)))]
+
 [(image|img)] colo[u]r [from] rgb[ ][\(]%-number%, %-number%, %-number%[\)][[,] [with] ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency)))]
-[(image|img)] colo[u]r [from] hsb[ ][\(]%-number%, %-number%, %-number%[\)][[,] [with] ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency)))]
 
 %color% with ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency))
 ```
-Gets color object from input Skript color, RGB, HSB or HEX code and with optional opacity.
+Gets color object from input Skript color, RGB or HEX code and with optional opacity.
 
 ---
 ## Image Width/Height
