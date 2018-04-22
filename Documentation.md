@@ -11,7 +11,7 @@ If you don't enter the background color it will create an empty transparent imag
 ---
 ## Get Image
 ```hs
-get [the] (image|img) (of|from) (url %url%|file %path%|base[ ]64 %text%) [and] (store|save) [[the] result] (in|to) [variable] %variable%
+get [the] (image|img) (of|from) (url %text%|file %text%|base[ ]64 %text%) [and] (store|save) [[the] result] (in|to) [variable] %variable%
 ```
 Gets image from an URL, a file or a base64 code and stores the image in the given variable.
 
