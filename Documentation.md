@@ -118,7 +118,7 @@ You should know what is bucket filling already. [Take this as an example.](https
 ```hs
 [(image|img)] colo[u]r %color%[[,] [with] ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency)))]
 
-[(image|img)] colo[u]r [from] rgb[ ][\(]%-number%, %-number%, %-number%[\)][[,] [with] ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency)))]
+[(image|img)] colo[u]r [from] rgb[ ][\(]%number%, %number%, %number%[\)][[,] [with] ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency)))]
 
 %color% with ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency))
 ```
