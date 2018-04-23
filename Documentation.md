@@ -35,7 +35,7 @@ Creates a text to write on an image with the specified ID and optional text.
 ```hs
 (write|draw) [[(image|img)] (text|string) [(with (id|name)|named)]] %text% (on|to) [(image|img)] %image% [at [location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
-Writes a pre-created text on an image. You can specify the **lower** left corner location of the text to write.
+Writes a pre-created text on an image. You can specify the **upper** left corner location of the text to write.
 <br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
 
 ---
