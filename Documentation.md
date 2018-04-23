@@ -11,7 +11,7 @@ If you don't enter the background color it will create an empty transparent imag
 ---
 ## Get Image
 ```hs
-get [the] (image|img) (of|from) (url %text%|file %text%|base[ ]64 %text%) [and] (store|save) [[the] result] (in|to) [variable] %variable%
+get [the] (image|img) (of|from) (url %url%|file %path%|base[ ]64 %base64%) [and] (store|save) [[the] result] (in|to) [variable] %variable%
 ```
 Gets image from an URL, a file or a base64 code and stores the image in the given variable.
 
@@ -28,7 +28,7 @@ Saves an image to a file.
 (create|generate) [a[n]] [(image|img)] (text|string) [(with (id|name)|named)] %text% [[and] with text %text%]
 ```
 Creates a text to write on an image with the specified ID and optional text.
-<br>To create a new line you can use "\n", or `%nl%` expression from [SkQuery](https://forums.skunity.com/resources/unofficial-skquery-fork-1-6-1-12.68).
+<br>To create a new line you can use "\n", or `%nl%` expression from [skQuery](https://forums.skunity.com/resources/unofficial-skquery-fork-1-6-1-12.68).
 <br>You can set properties (like font, underline, background color) of this text using the [Image Text Property](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-text-property) expressions.
 
 ## Write Text
@@ -113,6 +113,14 @@ draw a polygon outline with width 12 and with color blue on {_image} between cor
 You should know what is bucket filling already. [Take this as an example.](https://media.discordapp.net/attachments/353198636194332673/437225755034779667/Recursive_Flood_Fill_4_aka.gif) This effect can be very slow, depends on the image.
 <br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
 
+---
+## Register Font
+```hs
+(register|install|load) [new] font [family] [(from|of|at))] [file] %path%
+```
+Registers a new font from the specified font file. I'm not sure about if it supports font files except TTF or not.
+<br>**Note:** The registered font will be unregistered when you stop the server. You can put this effect to `on load` event in your script.
+
 # Expressions
 ## Color
 ```hs
@@ -153,21 +161,50 @@ Opacity of an image doesn't return anything, but can be set.
 ## Image Text Property
 ```hs
 (text|string) of [[(image|img)] (text|string)] %text%
+```
+The text of the image text. Can be set or reset. Returns text.
+<br>To create a new line on the text you can use "\n", or `%nl%` expression from [skQuery](https://forums.skunity.com/resources/unofficial-skquery-fork-1-6-1-12.68).
+
+```vb
 font[[( |-)]family] of [[(image|img)] (text|string)] %text%
-#Changers: set and reset (text)
+```
+The font of the image text. Can be set or reset. Returns text.
+<br> To get all avaiable font names, use [All Fonts](https://github.com/Blueyescat/image.sk/wiki/Documentation#all-fonts) expression; to register a new font, use [Register Font](https://github.com/Blueyescat/image.sk/wiki/Documentation#register-font) effect.
 
-(bold|italic|underline[d]|strikethrough) [state] of [[(image|img)] (text|string)] %text%
-#Changers: set and reset (boolean)
+```vb
+(bold|italic|underline[d]|strikethrough|outline[d]|(only|just) outline) [state] of [[(image|img)] (text|string)] %text%
+```
+Bold, italic, underline, strikethrought or outline states of the image text. Can be set or reset. Returns boolean.
+<br>Turning on the only outline state means the text will not be filled with the foreground color.
+<br>Turning on the outline state means the text will have a black outline with width 1 (default)
 
+```vb
 size of [[(image|img)] (text|string)] %text%
-#Changers: set and reset (number)
+```
+Returns the size of the image text. Can be set or reset. Returns number.
 
+```vb
 [foreground] colo[u]r of [[(image|img)] (text|string)] %text%
 background colo[u]r of [[(image|img)] (text|string)] %text%
-#Changers: set and reset (image color)
+outline colo[u]r of [[(image|img)] (text|string)] %text%
 ```
-Sets properties of a pre-created image text with ID.
-<br>To create a new line on the text you can use "\n", or `%nl%` expression from [SkQuery](https://forums.skunity.com/resources/unofficial-skquery-fork-1-6-1-12.68).
+Returns foreground, background or outline color of the image text. Can be set or reset. Returns image color.
+
+```vb
+outline (width|size) of [[(image|img)] (text|string)] %text%
+```
+Returns outline width of the image text, 1 by default and must be higher than 0. Can be set or reset. Returns number.
+
+```vb
+[the] (width|height|ascent|descent) of [(image|img)] (text|string) [(with (id|name)|named)] %text%
+```
+Returns width, height, ascent or descent sizes of the image text. Depends on the font, bold state and italic state. Can't be changed. Returns number.
+
+![](https://image.ibb.co/iNY5Tc/zxzxc.png)
+
+### Note
+Using underline, strikethrough and background color with outline in the same time isn't supported currently. These properties just won't work if you try to use.
+
 ---
 ## Image Text With ID
 ```hs
@@ -180,7 +217,14 @@ Can be deleted.
 ```hs
 [(all [[of] the]|the)] [(image|img)] (text|string)s
 ```
-Can be deleted.
+Can be cleared.
+
+---
+## All Fonts
+```hs
+[(all [[of] the]|the)] [available] font[( (families|[family] names)|s)]
+```
+Returns a list of all currently available fonts. Can't be edited. If you want to register a new font, use [Register Font](https://github.com/Blueyescat/image.sk/wiki/Documentation#register-font) effect.
 
 # Conditions
 ## Are Similar Colors
