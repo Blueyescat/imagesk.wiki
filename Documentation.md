@@ -3,7 +3,7 @@
 # Effects
 ## Create Image
 ```hs
-create [a[n]] [new] image with (width %number%[( and|,)] [with] height %number%|height %number%[( and|,)] [with] width %number%)[[( and|,)] [with] b[ack]g[round] [colo[u]r] %color%] [and] (store|save) [[the] result] (in|to) [variable] %variable%
+create [a[n]] [new] image with (width %number%[( and|,)] [with] height %number%|height %number%[( and|,)] [with] width %number%)[[( and|,)] [with] b[ack]g[round] [colo[u]r] %color%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
 Creates an image with specified width, height and background color and stores the image in the given variable.
 If you don't enter the background color it will create an empty transparent image.
@@ -11,7 +11,7 @@ If you don't enter the background color it will create an empty transparent imag
 ---
 ## Get Image
 ```hs
-get [the] (image|img) (of|from) (url %url%|file %path%|base[ ]64 %base64%) [and] (store|save) [[the] result] (in|to) [variable] %variable%
+get [the] (image|img) (of|from) (url %url%|file %path%|base[ ]64 %base64%) [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
 Gets image from an URL, a file or a base64 code and stores the image in the given variable.
 
