@@ -181,7 +181,7 @@ Bold, italic, underline, strikethrought or outline states of the image text. Can
 ```vb
 size of [[(image|img)] (text|string)] %text%
 ```
-Returns the size of the image text. Can be set or reset. Returns number.
+Returns the size of the image text. Can be set, increased, decreased or reset. Returns number.
 
 ```vb
 [foreground] colo[u]r of [[(image|img)] (text|string)] %text%
@@ -193,7 +193,7 @@ Returns foreground, background or outline color of the image text. Can be set or
 ```vb
 outline (width|size) of [[(image|img)] (text|string)] %text%
 ```
-Returns outline width of the image text, 1 by default and must be higher than 0. Can be set or reset. Returns number.
+Returns outline width of the image text, 1 by default and must be higher than 0. Can be set, increased, decreased and reset. Returns number.
 
 ```vb
 [the] (width|height|ascent|descent) of [(image|img)] (text|string) [(with (id|name)|named)] %text%
