@@ -119,7 +119,7 @@ You should know what is bucket filling already. [Take this as an example.](https
 (register|install|load) [new] font [family] [(from|of|at))] [file] %path%
 ```
 Registers a new font from the specified font file. I'm not sure about if it supports font files except TTF or not.
-<br>**Note:** The registered font will be unregistered when you stop the server. You can put this effect to `on load` event in your script.
+<br>**Note:** The registered font will be unregistered when the server is stopped. You can put this effect to `on load` event in your script.
 
 # Expressions
 ## Color
