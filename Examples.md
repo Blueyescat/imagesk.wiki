@@ -19,7 +19,7 @@ This code also registers a custom effect for generate meme code, because custom 
 <br>It will register Impact font from the specified file in line 2. By default, it is `impact.tff` file in `fonts` folder in the server folder. The font will be unregistered when the server stops. If you are sure about if Impact font is already installed in the operating system, you can remove the register font code if you want.
 <br>The algorithm supports new lines. Will create the 2nd line if the text is too long, also will make the text smaller automatically.
 <br>
-<br>The code below must be loaded before using it, also must be loaded after `!image.sk`, so putting it in a Skript file like `!!memeGen.sk` is fine.
+<br>The code below must be loaded before using it, also must be loaded after `!image.sk`, so putting it in a Skript file like `!memeGen.sk` is fine.
 <details><summary>Code</summary><p>
 
 ```vb
