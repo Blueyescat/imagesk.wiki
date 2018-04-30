@@ -126,7 +126,7 @@ Registers a new font from the specified font file. I'm not sure about if it supp
 ```hs
 [the] [last[ly]] [(created|generated|received|taken)] (image|img)
 ```
-Gets the latest created/received image. [Create Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#create-image) and [Get Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#get-image) effects set this. Can be used for `%image%` types in all (many all) effects or expressions for `%image%` type like [Resize Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#resize-image), [Write Text](https://github.com/Blueyescat/image.sk/wiki/Documentation#write-text), [Pixel Color](https://github.com/Blueyescat/image.sk/wiki/Documentation#pixel-color) and [Image Width/Height](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-widthheight)...
+Gets the latest created/received image. [Create Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#create-image) and [Get Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#get-image) effects set this. Can be used for `%image%` types in all (or many) syntaxes for `%image%` type like [Resize Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#resize-image), [Write Text](https://github.com/Blueyescat/image.sk/wiki/Documentation#write-text), [Pixel Color](https://github.com/Blueyescat/image.sk/wiki/Documentation#pixel-color) and [Image Width/Height](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-widthheight)...
 
 ---
 ## Color
