@@ -15,6 +15,7 @@
 1. [Register Font](https://github.com/Blueyescat/image.sk/wiki/Documentation#register-font)
 ### Expressions
 1. [Color](https://github.com/Blueyescat/image.sk/wiki/Documentation#color)
+1. [Last Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#last-image)
 1. [Image Width/Height](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-widthheight)
 1. [Pixel Color](https://github.com/Blueyescat/image.sk/wiki/Documentation#pixel-color)
 1. [Image/Color Opacity](https://github.com/Blueyescat/image.sk/wiki/Documentation#imagecolor-opacity)
