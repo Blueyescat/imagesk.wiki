@@ -20,6 +20,7 @@
 1. [Pixel Color](https://github.com/Blueyescat/image.sk/wiki/Documentation#pixel-color)
 1. [Image/Color Opacity](https://github.com/Blueyescat/image.sk/wiki/Documentation#imagecolor-opacity)
 1. [Image Text Property](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-text-property)
+1. [Image Text Sizes](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-text-sizes)
 1. [Image Text With ID](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-text-with-id)
 1. [All Image Texts](https://github.com/Blueyescat/image.sk/wiki/Documentation#all-image-texts)
 1. [All Fonts](https://github.com/Blueyescat/image.sk/wiki/Documentation#all-fonts)
