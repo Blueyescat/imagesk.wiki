@@ -202,15 +202,17 @@ outline (width|size) of [[(image|img)] (text|string)] %text%
 ```
 Returns outline width of the image text, 1 by default and must be higher than 0. Can be set, increased, decreased and reset. Returns number.
 
+### Note
+Using underline, strikethrough and background color with outline in the same time isn't supported currently. These properties just won't work if you try to use.
+
+---
+## Image Text Sizes
 ```vb
 [the] (width|height|ascent|descent) of [(image|img)] (text|string) [(with (id|name)|named)] %text%
 ```
 Returns width, height, ascent or descent sizes of the image text. Depends on the font, bold state and italic state. Can't be changed. Returns number.
 
 ![](https://image.ibb.co/iNY5Tc/zxzxc.png)
-
-### Note
-Using underline, strikethrough and background color with outline in the same time isn't supported currently. These properties just won't work if you try to use.
 
 ---
 ## Image Text With ID
