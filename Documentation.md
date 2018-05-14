@@ -88,9 +88,10 @@ Draws an oval or only an oval outline with specified vertical radius, horizontal
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a circle, you can use the [Draw Circle](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-circle) effect or make the width and height the same.
 
 ---
-## Draw Oval
+## Draw Circle
 ```hs
-draw [a[n]] circle [(1¦outline [with width %number%])] on [(image|img)] %image% with (radius|width|height) %number%[[( and|,)] [with] [colo[u]r] %color%] [at [[center] location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]```
+draw [a[n]] circle [(1¦outline [with width %number%])] on [(image|img)] %image% with (radius|width|height) %number%[[( and|,)] [with] [colo[u]r] %color%] [at [[center] location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+```
 Draws an circle or only a circle outline with specified radius, and color on an image. The location means center location of the circle.
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 <br>If you want to draw a circle, you can just make the width and height the same.
