@@ -10,6 +10,7 @@
 1. [Draw Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-image)
 1. [Draw Line](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-line)
 1. [Draw Oval](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-oval)
+1. [Draw Circle](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-circle)
 1. [Draw Polygon](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-polygon)
 1. [Bucket Fill](https://github.com/Blueyescat/image.sk/wiki/Documentation#bucket-fill)
 1. [Register Font](https://github.com/Blueyescat/image.sk/wiki/Documentation#register-font)
