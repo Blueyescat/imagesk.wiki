@@ -67,7 +67,7 @@ Returns a part of the image between specified locations.
 ```hs
 (draw|merge|paste) [(image|img)] %image% (on|with) [image] %image% [at [location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
-Pastes an image on another. You can specify the **upper** left corner location of the image to paste.
+Merges two images. You can specify the **upper** left corner location of the image to paste.
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 ---
