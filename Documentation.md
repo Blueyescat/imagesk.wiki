@@ -118,7 +118,7 @@ draw a polygon outline with width 12 and with color blue on the last created ima
 
 ### Second Syntax:
 Draws an polygon or just its outline using specified vertice count, radius, angle, color and center location on an image.
-<br>The angle is 180 by default. Thanks to @bi0qaw for the algorithm of this auto polygon generator.
+<br>The angle is 180 by default. Thanks to [@bi0qaw](https://github.com/bi0qaw) for the algorithm of this auto polygon generator.
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 <details><summary>Example</summary><p>
