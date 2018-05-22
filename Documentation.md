@@ -99,8 +99,11 @@ Draws an circle or only a circle outline with specified radius and color on an i
 ---
 ## Draw Polygon
 ```hs
-draw a polygon [(outline [(with ((flat|square) (cap|(edge|corner)[s])))] [with width %number%])][[( and|,)] with [colo[u]r] %object%] on [(image|img)] %image% ((between|at)|using) ([corner] locations|vertices|vertexes|points) %numbers% [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+draw a polygon [(1¦outline [(2¦with ((flat|square) (cap|(edge|corner)[s])))] [with width %-number%])][[( and|,)] with [colo[u]r] %-object%] on [(image|img)] %image% ((between|at)|using) ((corners|vertices|vertexes|points)|[(corner|vertice|vertex|point)] locations) %numbers% [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+
+draw a polygon [(1¦outline [(2¦with ((flat|square) (cap|(edge|corner)[s])))] [with width %-number%])][[( and|,)] with [colo[u]r] %-object%] on [(image|img)] %image% (with|using) %number% [of] (corners|vertices|vertexes|points) with radius %number%[( and|,) [with] angle %number%] [at [[center] location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
+### First Syntax:
 Draws an polygon or just its outline using specified corner locations and color on an image. 
 <br>**Note:** Input corner locations will be seperated two by two, for example if you enter **`5, 10, 15, 20, 25, 30`* this will make the polygon corners **`5, 10`**, **`15, 20`** and **`25, 30`**. Yeah, the syntax might look confusing. You can use brackets to make the syntax look better. Example: **`(5 and 10), (15 and 20) and (25 and 30)`**
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
@@ -108,7 +111,20 @@ Draws an polygon or just its outline using specified corner locations and color 
 <details><summary>Example</summary><p>
  
 ```vb
-draw a polygon outline with width 12 and with color blue on {_image} between corner locations (10 and 10), (512 and 256), (30 and 65) and (30 and 400)
+draw a polygon outline with width 12 and with color blue on the last created image between corner locations (10 and 10), (512 and 256), (30 and 65) and (30 and 400)
+```
+ 
+</p></details>
+
+### Second Syntax:
+Draws an polygon or just its outline using specified vertice count, radius, angle, color and center location on an image.
+<br>The angle is 180 by default. 
+<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
+
+<details><summary>Example</summary><p>
+ 
+```vb
+draw a polygon outline with width 12 and with color blue on the last created image using 6 vertices with radius 80 at center location 196, 80
 ```
  
 </p></details>
