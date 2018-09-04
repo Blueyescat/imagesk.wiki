@@ -150,7 +150,9 @@ Registers a new font from the specified font file. I'm not sure about if it supp
 ```hs
 [the] [last[ly]] [(created|generated|received|taken)] (image|img)
 ```
-Gets the latest created/received image. [Create Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#create-image) and [Get Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#get-image) effects set this. Can be used for `%image%` types in all (or many) syntaxes for `%image%` type like [Resize Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#resize-image), [Write Text](https://github.com/Blueyescat/image.sk/wiki/Documentation#write-text), [Pixel Color](https://github.com/Blueyescat/image.sk/wiki/Documentation#pixel-color) and [Image Width/Height](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-widthheight)...
+Gets the latest created/received image from [Create Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#create-image) or [Get Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#get-image) effects. Can be used for `%image%` expression in all (or many) syntaxes like [Resize Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#resize-image), [Write Text](https://github.com/Blueyescat/image.sk/wiki/Documentation#write-text), [Pixel Color](https://github.com/Blueyescat/image.sk/wiki/Documentation#pixel-color) and [Image Width/Height](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-widthheight)...
+
+Can be deleted.
 
 ---
 ## Color
@@ -255,8 +257,8 @@ Can be cleared.
 ---
 ## All Fonts
 ```hs
-[(all [[of] the]|the)] [available] font[( (families|[family] names)|s)]
-```
+[(all [[of] the]|the)] [available] fonts
+[(all [[of] the]|the)] [available] font (families|[family] names)```
 Returns a list of all currently available fonts. Can't be edited. If you want to register a new font, use [Register Font](https://github.com/Blueyescat/image.sk/wiki/Documentation#register-font) effect.
 
 # Conditions
