@@ -154,6 +154,28 @@ Gets the latest created/received image from [Create Image](https://github.com/Bl
 
 Can be deleted.
 
+# Expressions
+## Image Copy
+```hs
+(copied|cloned) [image[s]] %images%
+[a] (cop(y|ies)|clone[s]) of [image[s]] %images%
+%images%'[s] (cop(y|ies)|clone[s])
+```
+Copies the given images.
+
+<details><summary>Example Usage</summary><p>
+ 
+```vb
+on load:
+	set {images::template} to the image from file "images/template.png"
+
+# ... :
+	set {_template} to a copy of {images::template}
+	# Editing {_template} won't affect the stored template.
+```
+ 
+</p></details>
+
 ---
 ## Color
 ```hs
