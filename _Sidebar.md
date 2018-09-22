@@ -17,6 +17,7 @@
 ### Expressions
 1. [Color](https://github.com/Blueyescat/image.sk/wiki/Documentation#color)
 1. [Last Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#last-image)
+1. [Base64 Encoded Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#base64-encoded-image)
 1. [Image Copy](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-copy)
 1. [Image Width/Height](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-widthheight)
 1. [Pixel Color](https://github.com/Blueyescat/image.sk/wiki/Documentation#pixel-color)
