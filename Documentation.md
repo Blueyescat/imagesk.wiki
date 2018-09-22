@@ -11,14 +11,14 @@ If you don't enter the background color it will create an empty transparent imag
 ---
 ## Get Image
 ```hs
-get [the] (image|img) (of|from) (url %url%|file %path%|base[ ]64 %base64%) [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+get [the] (image|img) (of|from) (url %text%|file %text%|base[ ]64 %text%) [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
-Gets image from an URL, a file or a base64 code and stores the image in the given variable.
+Gets image from an URL, file or base64 code and stores the image in the given variable.
 
 ---
 ## Save Image
 ```hs
-(save|write) [(image|img)] %image% to [file] %path%
+(save|write) [(image|img)] %image% to [file] %text%
 ```
 Saves an image to a file.
 
@@ -99,9 +99,9 @@ Draws an circle or only a circle outline with specified radius and color on an i
 ---
 ## Draw Polygon
 ```hs
-draw a polygon [(1¦outline [(2¦with ((flat|square) (cap|(edge|corner)[s])))] [with width %-number%])][[( and|,)] with [colo[u]r] %-object%] on [(image|img)] %image% ((between|at)|using) ((corners|vertices|vertexes|points)|[(corner|vertice|vertex|point)] locations) %numbers% [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+draw a polygon [(1¦outline [(2¦with ((flat|square) (cap|(edge|corner)[s])))] [with width %number%])][[( and|,)] with [colo[u]r] %color%] on [(image|img)] %image% ((between|at)|using) ((corners|vertices|vertexes|points)|[(corner|vertice|vertex|point)] locations) %numbers% [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 
-draw a polygon [(1¦outline [(2¦with ((flat|square) (cap|(edge|corner)[s])))] [with width %-number%])][[( and|,)] with [colo[u]r] %-object%] on [(image|img)] %image% (with|using) %number% [of] (corners|vertices|vertexes|points) with radius %number%[( and|,) [with] angle %number%] [at [[center] location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+draw a polygon [(1¦outline [(2¦with ((flat|square) (cap|(edge|corner)[s])))] [with width %number%])][[( and|,)] with [colo[u]r] %color%] on [(image|img)] %image% (with|using) %number% [of] (corners|vertices|vertexes|points) with radius %number%[( and|,) [with] angle %number%] [at [[center] location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
 ### First Syntax:
 Draws an polygon or just its outline using specified corner locations and color on an image. 
@@ -140,7 +140,7 @@ You should know what is bucket filling already. [Take this as an example.](https
 ---
 ## Register Font
 ```hs
-(register|install|load) [new] font [family] [(from|of|at))] [file] %path%
+(register|install|load) [new] font [family] [(from|of|at))] [file] %text%
 ```
 Registers a new font from the specified font file. I'm not sure about if it supports font files except TTF or not.
 <br>**Note:** The registered font will be unregistered when the server stops. You can put this effect to `on load` event in your script.
@@ -177,11 +177,20 @@ on load:
 </p></details>
 
 ---
+## Base64 Encoded Image
+```hs
+base[ ]64 encoded [(image|img)] %image% [with [(format|file)] type %text%]
+base[ ]64 encoded [(image|img)] %image% [with (format|file) [type] %textg%]
+base[ ]64 encoded [(image|img)] %image% [with %text% [(format|file)] type]
+```
+Converts an image to base64 string.
+
+---
 ## Color
 ```hs
 [(image|img)] colo[u]r %color%[[,] [with] ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency)))]
 
-[(image|img)] colo[u]r [from] rgb[ ][\(]%number%, %number%, %number%[\)][[,] [with] ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency)))]
+[(image|img)] colo[u]r [from] rgb[ ][(]%number%, %number%, %number%[)][[,] [with] ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency)))]
 
 %color% with ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency))
 ```
