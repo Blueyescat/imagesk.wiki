@@ -28,7 +28,7 @@ Saves an image to a file.
 (create|generate) [a[n]] [(image|img)] (text|string) [(with (id|name)|named)] %text% [[and] with text %text%]
 ```
 Creates a text to write on an image with the specified ID and optional text.
-<br>To create a new line you can use "\n", or `%nl%` expression from [skQuery](https://forums.skunity.com/resources/unofficial-skquery-fork-1-6-1-12.68).
+<br>To create a new line you can use "\n", or `%nl%` expression from an addon.
 <br>You can set properties (like font, underline, background color) of this text using the [Image Text Property](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-text-property) expressions.
 
 ## Write Text
@@ -227,7 +227,7 @@ Opacity of an image doesn't return anything, but can be set.
 (text|string) of [[(image|img)] (text|string)] %text%
 ```
 The text of the image text. Can be set or reset. Returns text.
-<br>To create a new line on the text you can use "\n", or `%nl%` expression from [skQuery](https://forums.skunity.com/resources/unofficial-skquery-fork-1-6-1-12.68).
+<br>To create a new line on the text you can use "\n", or `%nl%` expression from an addon.
 
 ```vb
 font[[( |-)]family] of [[(image|img)] (text|string)] %text%
