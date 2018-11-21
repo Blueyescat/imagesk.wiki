@@ -199,8 +199,10 @@ Gets image color from input Skript color, RGB or HEX code and with optional opac
 ---
 ## Image Width/Height
 ```hs
-[the] (width|height) of %image%
-%image%'[s] (width|height)
+[the] (width|height) of [(image|img)] %image%
+[the] [(image|img)] (width|height) of %image%
+[(image|img)] %image%'s (width|height)
+%image%'s [(image|img)] (width|height)
 ```
 Returns the width or height of an image. You can't set this, you have to use the [Resize Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#resize-image) effect so you can specify what algorithm will be used to resize.
 
@@ -265,7 +267,10 @@ Using underline, strikethrough and background color with outline in the same tim
 ---
 ## Image Text Sizes
 ```vb
-[the] (width|height|ascent|descent) of [(image|img)] (text|string) [(with (id|name)|named)] %text%
+[the] (width|height|ascent|descent) of [(image|img) (text|string)] %text%
+[the] [(image|img) (text|string)] (width|height|ascent|descent) of %text%
+[(image|img) (text|string)] %text%'s (width|height|ascent|descent)
+%text%'s [(image|img) (text|string)] (width|height|ascent|descent)
 ```
 Returns width, height, ascent or descent sizes of the image text. Depends on the font, bold state and italic state. Can't be changed. Returns number.
 
