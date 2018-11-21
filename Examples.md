@@ -32,8 +32,8 @@ effect (generate|create|make) meme (with|using) [(image|img)] %object% (and [wit
 	trigger:
 		delay the current effect
 		set {_image} to expression-1
-		set {_imageWidth} to width of {_image}
-		set {_imageHeight} to height of {_image}
+		set {_imageWidth} to image width of {_image}
+		set {_imageHeight} to image height of {_image}
 		set {_lines::*} to expressions-2
 		create an image text with id "line"
 		set font of "line" to "Impact"
@@ -87,6 +87,8 @@ effect (generate|create|make) meme (with|using) [(image|img)] %object% (and [wit
 					if {_line} is not 1:
 						loop size of {_texts::*} - {_line2} times:
 							remove height of "line" - 8 from {_y}
+					if outline width of "line" is -0:
+						set outline width of "line" to 0
 					write "line" on {_image} at location {_x}, {_y}
 		delete image text with id "line"
 		continue
