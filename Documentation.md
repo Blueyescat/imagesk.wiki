@@ -145,6 +145,18 @@ You should know what is bucket filling already. [Take this as an example.](https
 Registers a new font from the specified font file. I'm not sure about if it supports font files except TTF or not.
 <br>**Note:** The registered font will be unregistered when the server stops. You can put this effect to `on load` event in your script.
 
+---
+## Upload Image to Discord (Vixio)
+```hs
+upload (image|img) %image% [with ([(format|file)] type|[file] format) %text%] [with (message|embed) %message/text%] to %user/channel% [with %bot/text%]
+
+upload [the] [last[ly]] [(created|generated|received|taken)] (image|img) [with ([(format|file)] type|[file] format) %text%] [with (message|embed) %message/text%] to %user/channel% [with %bot/text%]
+```
+**Requires [imageVixio.sk](https://github.com/Blueyescat/image.sk/blob/master/README.md#imagevixiosk)**
+
+Uploads an image to a Discord channel. All expressions except `%image%` are related to the Vixio addon. Better than saving the image to a file and uploading it.
+
+<!-- Invisible character -->﻿
 # Expressions
 ## Last Image
 ```hs
