@@ -179,8 +179,7 @@ on load:
 ---
 ## Base64 Encoded Image
 ```hs
-base[ ]64 encoded [(image|img)] %image% [with [(format|file)] type %text%]
-base[ ]64 encoded [(image|img)] %image% [with (format|file) [type] %text%]
+base[ ]64 encoded [(image|img)] %object% [with ([(format|file)] type|[file] format) %-string%]
 ```
 Converts an image to base64 string.
 
