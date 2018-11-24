@@ -14,6 +14,7 @@
 1. [Draw Polygon](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-polygon)
 1. [Bucket Fill](https://github.com/Blueyescat/image.sk/wiki/Documentation#bucket-fill)
 1. [Register Font](https://github.com/Blueyescat/image.sk/wiki/Documentation#register-font)
+1. [Upload Image to Discord](https://github.com/Blueyescat/image.sk/wiki/Documentation#upload-image-to-discord-vixio) (Vixio)
 ### Expressions
 1. [Color](https://github.com/Blueyescat/image.sk/wiki/Documentation#color)
 1. [Last Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#last-image)
