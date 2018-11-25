@@ -1,9 +1,16 @@
-**Note:** Pixel coordinates start from 1.
+### Notes
+* Pixel coordinates start from 1.
+* You will see these in the syntaxes:
+  ```hs
+  width %number%[( and|,)] [with] height %number%
+  (width [radius]|vertical radius) %number%[( and|,)] [with] (height [radius]|horizontal radius) %number%
+  ```
+  The width and height order doesn't matter.
 
 # Effects
 ## Create Image
 ```hs
-create [a[n]] [new] image with (width %number%[( and|,)] [with] height %number%|height %number%[( and|,)] [with] width %number%)[[( and|,)] [with] b[ack]g[round] [colo[u]r] %color%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+create [a[n]] [new] image with width %number%[( and|,)] [with] height %number%[[( and|,)] [with] b[ack]g[round] [colo[u]r] %color%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
 Creates an image with specified width, height and background color and stores the image in the given variable.
 If you don't enter the background color it will create an empty transparent image.
@@ -41,7 +48,7 @@ Writes a pre-created text on an image. You can specify the **upper** left corner
 ---
 ## Resize Image
 ```hs
-resize [(image|img)] %image% to [sizes] (width %number%[( and|,)] height %number%|height %number%[( and|,)] width %number%) [(with|using) algorithm %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+resize [(image|img)] %image% to [sizes] width %number%[( and|,)] height %number% [(with|using) algorithm %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
 Resizes an image to specified width and height using the specified algorithm.
 <br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
@@ -108,7 +115,7 @@ draw a rectangle with width 192 and height 64 with color red with opacity 80 on 
 ---
 ## Draw Oval
 ```hs
-draw [a[n]] oval [(outline [with width %number%])] on [(image|img)] %image% with ((width [radius]|vertical radius) %number%[( and|,)] [with] (height [radius]|horizontal radius) %number%|(height [radius]|horizontal radius) %number%[( and|,)] [with] (width [radius]|vertical radius) %number%)[[( and|,)] [with] [colo[u]r] %object%] [at [[center] location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+draw [a[n]] oval [(outline [with width %number%])] on [(image|img)] %image% with (width [radius]|vertical radius) %number%[( and|,)] [with] (height [radius]|horizontal radius) %number%[[( and|,)] [with] [colo[u]r] %object%] [at [[center] location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
 Draws an oval or only an oval outline with specified vertical radius, horizontal radius and color on an image. The location means center location of the oval.
 <br>For example if you make the vertical radius 200 then the width of the oval will ve 400.
