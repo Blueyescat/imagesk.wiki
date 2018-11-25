@@ -3,6 +3,7 @@
 * You will see these in the syntaxes:
   ```hs
   width %number%[( and|,)] [with] height %number%
+  
   (width [radius]|vertical radius) %number%[( and|,)] [with] (height [radius]|horizontal radius) %number%
   ```
   The width and height order doesn't matter.
