@@ -79,6 +79,33 @@ Draws a line with specifed color and width on an image. By default, the line edg
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 ---
+## Draw Rectangle
+```hs
+draw [a] rectangle [(outline [with width %number%])] with width %number%[( and|,)] [with] height %number%[[( and|,)] with [colo[u]r] %color%] on [(image|img)] %image% [at [location] %number%( and|,) %number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variables%]
+```
+Draws a rectangle or only a rectangle outline with specified width, height and color on an image. The location means left top location of the rectangle.
+<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a rectangle with rounded corners, you can use the [Draw Rounded Rectangle](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-rounded-rectangle) effect.
+
+---
+## Draw Rounded Rectangle
+```hs
+draw [a] rounded rectangle [(outline [with width %number%])] with arc width %number%[( and|,)] [with] height %number% with [rectangle] width %number%[( and|,)] [with] height %number%[[( and|,)] with [colo[u]r] %color%] on [(image|img)] %image% [at [location] %number%( and|,) %number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+```
+Draws a rectangle or only a rectangle outline, but with rounded corners, with specified arc width, arc height, width, height and color on an image. The location means left top location of the rectangle.
+<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a rectangle with rounded corners, you can use the [Draw Rounded Rectangle](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-rounded-rectangle) effect.
+
+<details><summary>Examples</summary><p>
+ 
+```vb
+create an image with width 256 and height 256 with background color black
+draw a rounded rectangle outline with width 8 with arc width 50 and height 100 with rectangle width 128 and height 128 with color white on the image at 64, 64
+draw a rectangle with width 192 and height 64 with color red with opacity 80 on the image at 32, 96
+```
+**Output:** https://i.ibb.co/S36DmjD/image.png
+
+</p></details>
+
+---
 ## Draw Oval
 ```hs
 draw [a[n]] oval [(outline [with width %number%])] on [(image|img)] %image% with ((width [radius]|vertical radius) %number%[( and|,)] [with] (height [radius]|horizontal radius) %number%|(height [radius]|horizontal radius) %number%[( and|,)] [with] (width [radius]|vertical radius) %number%)[[( and|,)] [with] [colo[u]r] %object%] [at [[center] location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
@@ -99,9 +126,9 @@ Draws an circle or only a circle outline with specified radius and color on an i
 ---
 ## Draw Polygon
 ```hs
-draw a polygon [(1¦outline [(2¦with ((flat|square) (cap|(edge|corner)[s])))] [with width %number%])][[( and|,)] with [colo[u]r] %color%] on [(image|img)] %image% ((between|at)|using) ((corners|vertices|vertexes|points)|[(corner|vertice|vertex|point)] locations) %numbers% [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+draw a polygon [(outline [(with ((flat|square) (cap|(edge|corner)[s])))] [with width %number%])][[( and|,)] with [colo[u]r] %color%] on [(image|img)] %image% ((between|at)|using) ((corners|vertices|vertexes|points)|[(corner|vertice|vertex|point)] locations) %numbers% [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 
-draw a polygon [(1¦outline [(2¦with ((flat|square) (cap|(edge|corner)[s])))] [with width %number%])][[( and|,)] with [colo[u]r] %color%] on [(image|img)] %image% (with|using) %number% [of] (corners|vertices|vertexes|points) with radius %number%[( and|,) [with] angle %number%] [at [[center] location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+draw a polygon [(outline [(with ((flat|square) (cap|(edge|corner)[s])))] [with width %number%])][[( and|,)] with [colo[u]r] %color%] on [(image|img)] %image% (with|using) %number% [of] (corners|vertices|vertexes|points) with radius %number%[( and|,) [with] angle %number%] [at [[center] location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
 ### First Syntax:
 Draws an polygon or just its outline using specified corner locations and color on an image. 
