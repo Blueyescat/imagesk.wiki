@@ -21,7 +21,7 @@ This code also registers a custom effect for generate meme code, because custom 
 <br>
 <br>The code below must be loaded before using it, also must be loaded after `!image.sk`, so putting it in a Skript file like `!memeGen.sk` is fine.
 <br>
-<br>Download Impact.ttf: https://file.io/Z7KXQj
+<br>Download Impact.ttf: https://drive.google.com/file/d/1nfX3M46ehhiiyt8hPC2E3eR1NU2ohBq3/view?usp=sharing
 <details><summary>Code</summary><p>
 
 ```vb
