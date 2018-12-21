@@ -199,7 +199,7 @@ upload (image|img) %image% [with ([(format|file)] type|[file] format) %text%] [w
 
 upload [the] [last[ly]] [(created|generated|received|taken)] (image|img) [with ([(format|file)] type|[file] format) %text%] [with (message|embed) %message/text%] to %user/channel% [with %bot/text%]
 ```
-**Requires [imageVixio.sk](https://github.com/Blueyescat/image.sk/blob/master/README.md#imagevixiosk)**
+**Requires [imageVixio.sk](https://github.com/Blueyescat/image.sk#imagevixiosk)**
 
 Uploads an image to a Discord channel. All expressions except `%image%` are related to the Vixio addon. Better than saving the image to a file and uploading it.
 
