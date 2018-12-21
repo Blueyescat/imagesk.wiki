@@ -15,6 +15,7 @@
 1. [Draw Circle](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-circle)
 1. [Draw Polygon](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-polygon)
 1. [Bucket Fill](https://github.com/Blueyescat/image.sk/wiki/Documentation#bucket-fill)
+1. [Make Image Rounded](https://github.com/Blueyescat/image.sk/wiki/Documentation#make-image-rounded)
 1. [Register Font](https://github.com/Blueyescat/image.sk/wiki/Documentation#register-font)
 1. [Upload Image to Discord](https://github.com/Blueyescat/image.sk/wiki/Documentation#upload-image-to-discord-vixio)
 ### Expressions
