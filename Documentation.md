@@ -173,6 +173,18 @@ You should know what is bucket filling already. [Take this as an example.](https
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 ---
+## Make Image Rounded
+```hs
+make [(image|img)] %image% rounded with arc width %number%[( and|,)] [with] height %number% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+round [(image|img)] %image% with arc width %number%[( and|,)] [with] height %number% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+
+make [(image|img)] %image% (circle|[fully] rounded) [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+[fully] round [(image|img)] %image% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+```
+Makes the image rounded. If you want to make the image a circle, the image must be square (See: [Resize Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#resize-image)) and the arc sizes must be the same with the image sizes. **Or you can just use the last two patterns!**
+<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
+
+---
 ## Register Font
 ```hs
 (register|install|load) [new] font [family] [(from|of|at))] [file] %text%
