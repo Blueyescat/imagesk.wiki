@@ -33,7 +33,7 @@ Saves an image to a file.
 ---
 ## Create Image Text
 ```hs
-(create|generate) [a[n]] [(image|img)] (text|string) [(with (id|name)|named)] %text% [[and] with text %text%]
+(create|generate) [a[n]] [new] [(image|img)] (text|string) [(with (id|name)|named)] %text% [[and] with text %text%]
 ```
 Creates a text to write on an image with the specified ID and optional text.
 <br>To create a new line you can use "\n", or `%nl%` expression from an addon.
