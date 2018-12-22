@@ -1,4 +1,4 @@
-## Documentation
+## [Documentation](https://github.com/Blueyescat/image.sk/wiki/Documentation)
 ### Effects
 1. [Create Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#create-image)
 1. [Get Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#get-image)
