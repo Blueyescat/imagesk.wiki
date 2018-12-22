@@ -185,11 +185,25 @@ Makes the image rounded. If you want to make the image a circle, the image must 
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 ---
+## Make Mask
+```hs
+make mask on [(image|img)] %image% using [(image|img)] %image% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+mask [(image|img)] %image% by [(image|img)] %image% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+make [(image|img)] %image% masked by [(image|img)] %image% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+```
+Makes mask on an image using another image as the mask. Both images must be in the same size (See: [Resize Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#resize-image)) or the effect won't do anything.
+<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
+
+**How it works:**
+
+![Preview](https://i.ibb.co/Sd3x9zV/maskpreview-fw.png)
+
+---
 ## Register Font
 ```hs
 (register|install|load) [new] font [family] [(from|of|at))] [file] %text%
 ```
-Registers a new font from the specified font file. I'm not sure about if it supports font files except TTF or not.
+Registers a new font from the specified font file.
 <br>**Note:** The registered font will be unregistered when the server stops. You can put this effect to `on load` event in your script.
 
 ---
