@@ -116,8 +116,11 @@ save the image to "memes/justin.png"
 ---
 ### Example 3 - Discord User Stats Card
 
-Simple code that generates Discord user stats card. This is a template, not a full Discord stats system.
-#### Code: [Click Here](https://gist.githubusercontent.com/Blueyescat/5a9750a7aafef28cfc40f9c2eb40aff7/raw/4a24f2ae0905e452c24cec7fd223eab13dcb8681/gistfile1.txt)
+Simple code that generates Discord user stats card. This is a template, not a full Discord stats system. But calculates size of the progress bar.
+**Code:** [Click Here](https://gist.githubusercontent.com/Blueyescat/5a9750a7aafef28cfc40f9c2eb40aff7/raw/4a24f2ae0905e452c24cec7fd223eab13dcb8681/gistfile1.txt)
 
-#### Preview
+**Preview**
+
 ![Preview](https://i.ibb.co/tCmvKdt/test.png)
+
+**See Also:** [Upload Image to Discord Effect](https://github.com/Blueyescat/image.sk/wiki/Documentation#upload-image-to-discord-vixio)
