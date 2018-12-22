@@ -351,7 +351,8 @@ Can be cleared.
 ## All Fonts
 ```hs
 [(all [[of] the]|the)] [available] fonts
-[(all [[of] the]|the)] [available] font (families|[family] names)```
+[(all [[of] the]|the)] [available] font (families|[family] names)
+```
 Returns a list of all currently available fonts. Can't be edited. If you want to register a new font, use [Register Font](https://github.com/Blueyescat/image.sk/wiki/Documentation#register-font) effect.
 
 # Conditions
