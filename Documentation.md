@@ -196,7 +196,7 @@ Makes mask on an image using another image as the mask. Both images must be in t
 
 **How it works:**
 
-![Preview](https://i.ibb.co/Sd3x9zV/maskpreview-fw.png)
+![Preview](https://i.ibb.co/QJPbz96/maskpreview.png)
 
 ---
 ## Register Font
