@@ -350,7 +350,7 @@ Returns width, height, ascent or descent sizes of the image text. Depends on the
 ---
 ## Image Text With ID
 ```hs
-[the] [(image|img)] (text|string) [(with (id|name)|named)] %text%
+[the] [(image|img)] (text|string) [((with|from) (id|name)|named)] %text%
 ```
 Can be deleted.
 
