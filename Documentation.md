@@ -37,7 +37,7 @@ Saves an image to a file.
 ```
 Creates a text to write on an image with the specified ID and optional text.
 <br>To create a new line you can use "\n", or `%nl%` expression from an addon.
-<br>You can set properties (like font, underline, background color) of this text using the [Image Text Property](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-text-property) expressions.
+<br>You can set properties (like font, underline, background color) of this text using the [Image Text Property](https://github.com/Blueyescat/imagesk/wiki/Documentation#image-text-property) expressions.
 
 ## Write Text
 ```hs
@@ -92,7 +92,7 @@ Draws a line with specifed color and width on an image. By default, the line edg
 draw [a] rectangle [(outline [with width %number%])] with width %number%[( and|,)] [with] height %number%[[( and|,)] with [colo[u]r] %color%] on [(image|img)] %image% [at [location] %number%( and|,) %number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Draws a rectangle or only a rectangle outline with specified width, height and color on an image. The location means left top location of the rectangle.
-<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a rectangle with rounded corners, you can use the [Draw Rounded Rectangle](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-rounded-rectangle) effect.
+<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a rectangle with rounded corners, you can use the [Draw Rounded Rectangle](https://github.com/Blueyescat/imagesk/wiki/Documentation#draw-rounded-rectangle) effect.
 
 ---
 ## Draw Rounded Rectangle
@@ -100,7 +100,7 @@ Draws a rectangle or only a rectangle outline with specified width, height and c
 draw [a] rounded rectangle [(outline [with width %number%])] with arc width %number%[( and|,)] [with] height %number% with [rectangle] width %number%[( and|,)] [with] height %number%[[( and|,)] with [colo[u]r] %color%] on [(image|img)] %image% [at [location] %number%( and|,) %number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Draws a rectangle or only a rectangle outline, but with rounded corners, with specified arc width, arc height, width, height and color on an image. The location means left top location of the rectangle.
-<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a rectangle with rounded corners, you can use the [Draw Rounded Rectangle](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-rounded-rectangle) effect.
+<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a rectangle with rounded corners, you can use the [Draw Rounded Rectangle](https://github.com/Blueyescat/imagesk/wiki/Documentation#draw-rounded-rectangle) effect.
 
 <details><summary>Examples</summary><p>
  
@@ -120,7 +120,7 @@ draw [a[n]] oval [(outline [with width %number%])] on [(image|img)] %image% with
 ```
 Draws an oval or only an oval outline with specified vertical radius, horizontal radius and color on an image. The location means center location of the oval.
 <br>For example if you make the vertical radius 200 then the width of the oval will ve 400.
-<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a circle, you can use the [Draw Circle](https://github.com/Blueyescat/image.sk/wiki/Documentation#draw-circle) effect or make the width and height the same.
+<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a circle, you can use the [Draw Circle](https://github.com/Blueyescat/imagesk/wiki/Documentation#draw-circle) effect or make the width and height the same.
 
 ---
 ## Draw Circle
@@ -181,7 +181,7 @@ round [(image|img)] %image% with arc width %number%[( and|,)] [with] height %num
 make [(image|img)] %image% (circle|[fully] rounded) [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 [fully] round [(image|img)] %image% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
-Makes the image rounded. If you want to make the image a circle, the image must be square (See: [Resize Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#resize-image)) and the arc sizes must be the same with the image sizes. **Or you can just use the last two patterns!**
+Makes the image rounded. If you want to make the image a circle, the image must be square (See: [Resize Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#resize-image)) and the arc sizes must be the same with the image sizes. **Or you can just use the last two patterns!**
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 ---
@@ -191,7 +191,7 @@ make mask on [(image|img)] %image% using [(image|img)] %image% [[and] (store|sav
 mask [(image|img)] %image% by [(image|img)] %image% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 make [(image|img)] %image% masked by [(image|img)] %image% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
-Makes mask on an image using another image as the mask. Both images must be in the same size (See: [Resize Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#resize-image)) or the effect won't do anything.
+Makes mask on an image using another image as the mask. Both images must be in the same size (See: [Resize Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#resize-image)) or the effect won't do anything.
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 **How it works:**
@@ -213,17 +213,17 @@ upload (image|img) %image% [with ([(format|file)] type|[file] format) %text%] [w
 
 upload [the] [last[ly]] [(created|generated|received|taken)] (image|img) [with ([(format|file)] type|[file] format) %text%] [with (message|embed) %message/text%] to %user/channel% [with %bot/text%]
 ```
-**Requires [imageVixio.sk](https://github.com/Blueyescat/image.sk#imagevixiosk)**
+**Requires Vixio support of imagesk, see: [Installing](https://github.com/Blueyescat/imagesk#installing)**
 
 Uploads an image to a Discord channel. All expressions except `%image%` are related to the Vixio addon. Better than saving the image to a file and uploading it.
 
-<!-- Invisible character -->﻿
+<!-- invisible character -->﻿
 # Expressions
 ## Last Image
 ```hs
 [the] [last[ly]] [(created|generated|received|taken)] (image|img)
 ```
-Gets the latest created/received image from [Create Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#create-image) or [Get Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#get-image) effects. Can be used for `%image%` expression in all (or many) syntaxes like [Resize Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#resize-image), [Write Text](https://github.com/Blueyescat/image.sk/wiki/Documentation#write-text), [Pixel Color](https://github.com/Blueyescat/image.sk/wiki/Documentation#pixel-color) and [Image Width/Height](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-widthheight)...
+Gets the latest created/received image from [Create Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#create-image) or [Get Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#get-image) effects. Can be used for `%image%` expression in all (or many) syntaxes like [Resize Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#resize-image), [Write Text](https://github.com/Blueyescat/imagesk/wiki/Documentation#write-text), [Pixel Color](https://github.com/Blueyescat/imagesk/wiki/Documentation#pixel-color) and [Image Width/Height](https://github.com/Blueyescat/imagesk/wiki/Documentation#image-widthheight)...
 
 Can be deleted.
 
@@ -275,7 +275,7 @@ Gets image color from input Skript color, RGB or HEX code and with optional opac
 [(image|img)] %image%'s (width|height)
 %image%'s [(image|img)] (width|height)
 ```
-Returns the width or height of an image. You can't set this, you have to use the [Resize Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#resize-image) effect so you can specify what algorithm will be used to resize.
+Returns the width or height of an image. You can't set this, you have to use the [Resize Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#resize-image) effect so you can specify what algorithm will be used to resize.
 
 ---
 ## Pixel Color
@@ -306,7 +306,7 @@ The text of the image text. Can be set or reset. Returns text.
 font[[( |-)]family] of [[(image|img)] (text|string)] %text%
 ```
 The font of the image text. Can be set or reset. Returns text.
-<br> To get all avaiable font names, use [All Fonts](https://github.com/Blueyescat/image.sk/wiki/Documentation#all-fonts) expression; to register a new font, use [Register Font](https://github.com/Blueyescat/image.sk/wiki/Documentation#register-font) effect.
+<br> To get all avaiable font names, use [All Fonts](https://github.com/Blueyescat/imagesk/wiki/Documentation#all-fonts) expression; to register a new font, use [Register Font](https://github.com/Blueyescat/imagesk/wiki/Documentation#register-font) effect.
 
 ```vb
 (bold|italic|underline[d]|strikethrough|outline[d]|(only|just) outline) [state] of [[(image|img)] (text|string)] %text%
@@ -367,7 +367,7 @@ Can be cleared.
 [(all [[of] the]|the)] [available] fonts
 [(all [[of] the]|the)] [available] font (families|[family] names)
 ```
-Returns a list of all currently available fonts. Can't be edited. If you want to register a new font, use [Register Font](https://github.com/Blueyescat/image.sk/wiki/Documentation#register-font) effect.
+Returns a list of all currently available fonts. Can't be edited. If you want to register a new font, use [Register Font](https://github.com/Blueyescat/imagesk/wiki/Documentation#register-font) effect.
 
 # Conditions
 ## Are Similar Colors
