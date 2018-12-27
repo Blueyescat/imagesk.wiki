@@ -18,6 +18,8 @@ Please always use the latest version of skript-mirror and imagesk. If you see an
 
 **Vixio Support:** Adds some special codes such as uploading an image to Discord depending on the [Vixio](https://github.com/iBlitzkriegi/Vixio) addon.
 
+When updating imagesk, just get the new folder and replace with your old folder.
+
 ### Discord
 - Blueyescat#0733
 - [**My personal Discord Server**](https://discord.gg/ayvQQtq) (Global)
