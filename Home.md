@@ -20,6 +20,8 @@ Please always use the latest version of skript-mirror and imagesk. If you see an
 
 When updating imagesk, just get the new folder and replace with your old folder.
 
+To reload/enable/disable imagesk, use **`/sk reload imagesk/`** since it is a folder.
+
 ### Discord
 - Blueyescat#0733
 - [**My personal Discord Server**](https://discord.gg/ayvQQtq) (Global)
