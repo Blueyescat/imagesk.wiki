@@ -89,8 +89,7 @@ Draws a line with specified color and width on an image. By default, the line ed
 ---
 ## Draw Rectangle
 ```hs
-draw [a] rectangle [(outline [with width %number%])] with width %number%[( and|,)] [with] height %number%[[( and|,)] with 
-%color%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% [at [location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+draw [a] rectangle [(outline [with width %number%])] with width %number%[( and|,)] [with] height %number%[[( and|,)] with %color%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% [at [location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Draws a rectangle or only a rectangle outline with specified width, height and color on an image. The location means left top location of the rectangle.
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a rectangle with rounded corners, you can use the [Draw Rounded Rectangle](https://github.com/Blueyescat/imagesk/wiki/Documentation#draw-rounded-rectangle) effect.
