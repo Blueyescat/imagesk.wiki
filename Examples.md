@@ -1,6 +1,6 @@
-You can send your example codes to me on Discord (**`Blueyescat#0733`**) in direct messages!
+You can send your example codes in my Discord server: https://discord.gg/ayvQQtq
 
-### Example 1 - Resizing Images
+## Example 1 - Resizing Images
 ```vb
 get image from url "https://image.ibb.co/fcOq9H/8YjB0k.jpg" and store the result to variable {_image}
 set {_width} to width of {_image}
@@ -14,7 +14,7 @@ Gets an image from an URL and resizes it to half-sizes using two different algor
 <br>Want to see the differences between the algorithms? [Base Image](https://image.ibb.co/fcOq9H/8YjB0k.jpg) - [Algorithm 2](https://image.ibb.co/daKDUH/JQj1dE.png) - [Algorithm 5](https://image.ibb.co/i4Lywx/OojgJ3.png)
 
 ---
-### Example 2 - Meme Generator
+## Example 2 - Meme Generator
 This code also registers a custom effect for generate meme code, because custom effects supports delay.
 <br>It will register Impact font from the specified file in line 2. It is `impact.ttf` file in `fonts` folder in the server folder. The font will be unregistered when the server stops. If you are sure about that Impact font is already installed in the system, you can remove the register font code if you want.
 <br>The algorithm supports new lines. So it will create the 2nd line if the text is too long, also will make the text smaller automatically.
@@ -114,7 +114,7 @@ save the image to "memes/justin.png"
 <br>The example code will create this meme: [https://image.ibb.co/edtSGx/justin.png](https://image.ibb.co/edtSGx/justin.png) Looks pretty good.
 
 ---
-### Example 3 - Discord User Stats Card
+## Example 3 - Discord User Stats Card
 
 Simple code that generates Discord user stats card. This is a template, not a full Discord stats system. But it calculates something such as size of the progress bar.
 
@@ -125,3 +125,64 @@ Simple code that generates Discord user stats card. This is a template, not a fu
 ![Preview](https://i.ibb.co/tCmvKdt/test.png)
 
 **See Also:** [Upload Image to Discord Effect](https://github.com/Blueyescat/imagesk/wiki/Documentation#upload-image-to-discord-vixio)
+
+---
+## Example 4 - Rotating Text
+```vb
+create an image with width 256 and height 256 with background color black
+
+create new image text with id "test" with content "0 degree"
+set size of "test" to 30
+set font of "test" to "Comic Sans MS"
+set {_textWidth} to width of "test"
+set {_textHeight} to height of "test"
+
+write image text with id "test" on the image at location (128 - {_textWidth} / 2), (128 - {_textHeight} / 2)
+
+set content of "test" to "20 degree"
+write image text with id "test" on the image at location (128 - {_textWidth} / 2), (128 - {_textHeight} / 2) with rotation 20 degree angle
+
+set content of "test" to "90 degree"
+write image text with id "test" on the image at location (128 - {_textWidth} / 2), (128 - {_textHeight} / 2) with rotation 90 degree angle
+
+set content of "test" to "-45 degree"
+write image text with id "test" on the image at location (128 - {_textWidth} / 2), (128 - {_textHeight} / 2) with rotation -45 degree angle
+```
+### Preview
+<details><summary>PNG</summary><p>
+
+![](https://i.ibb.co/dMc3khc/image.png)
+
+</p></details>
+
+<details><summary>GIF</summary><p>
+
+![](https://i.ibb.co/8shHbCF/degree-Gif.gif)
+
+</p></details>
+
+---
+## Example 5 - Rotation objects with a specified Origin Location
+
+```vb
+create an image with width 512 and height 512 with background color black
+draw circle with radius 5 and color light green on the image at location 256, 256
+
+create new image text with id "test" with content "imagesk"
+set size of "test" to 30
+set font of "test" to "Comic Sans MS"
+set {_textWidth} to width of "test"
+set {_textHeight} to height of "test"
+
+loop 0, 45, 90, 135, 180, 225, 270 and 315:
+    write image text with id "test" on the image at location 300, (256 - {_textHeight}) - 10 with rotation loop-number degree using origin location 256, 256 
+    draw line with width 10 with rotation loop-number degree using origin location 256, 256 on the image from location 300, 256 to (300 + {_textWidth}), 256
+```
+(we used location of the green dot as the origin location)
+
+### Preview
+<details><summary>Open Spoiler</summary><p>
+
+![](https://i.ibb.co/12nWpwb/image.png)
+
+</p></details>
