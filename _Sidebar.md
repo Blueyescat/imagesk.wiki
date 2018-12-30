@@ -1,4 +1,6 @@
 ## [Documentation](https://github.com/Blueyescat/image.sk/wiki/Documentation)
+How Rotation Works: https://github.com/Blueyescat/imagesk/wiki/Using-Rotation
+
 ### Effects
 1. [Create Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#create-image)
 1. [Get Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#get-image)
