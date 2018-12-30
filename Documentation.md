@@ -6,7 +6,7 @@
   
   horizontal radius %-number%[( and|,)] [with] vertical radius %-number%
   ```
-  The width/height or horizontal/vertical order doesn't matter.
+  The width/height and horizontal/vertical order doesn't matter.
 
 # Effects
 ## Create Image
