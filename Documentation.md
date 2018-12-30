@@ -9,7 +9,7 @@
   The width/height and horizontal/vertical order doesn't matter.
 
 ### How Rotation Works
-You will see rotation in the syntaxes, check this page for how it works: https://github.com/Blueyescat/imagesk/wiki/Using-Rotation
+You will see rotation in the syntaxes, check this page to see how it works: https://github.com/Blueyescat/imagesk/wiki/Using-Rotation
 
 # Effects
 ## Create Image
