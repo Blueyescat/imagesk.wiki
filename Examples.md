@@ -162,7 +162,7 @@ write image text with id "test" on the image at location (128 - {_textWidth} / 2
 </p></details>
 
 ---
-## Example 5 - Rotation objects with a specified Origin Location
+## Example 5 - Rotating Objects with a Specified Origin Location
 
 ```vb
 create an image with width 512 and height 512 with background color black
