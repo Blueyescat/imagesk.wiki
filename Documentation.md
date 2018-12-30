@@ -4,9 +4,9 @@
   ```hs
   width %number%[( and|,)] [with] height %number%
   
-  (width [radius]|vertical radius) %number%[( and|,)] [with] (height [radius]|horizontal radius) %number%
+  horizontal radius %-number%[( and|,)] [with] vertical radius %-number%
   ```
-  The width and height order doesn't matter.
+  The width/height or horizontal/vertical order doesn't matter.
 
 # Effects
 ## Create Image
@@ -33,7 +33,7 @@ Saves an image to a file.
 ---
 ## Create Image Text
 ```hs
-(create|generate) [a[n]] [new] [(image|img)] (text|string) [(with (id|name)|named)] %text% [[and] with text %text%]
+(create|generate) [a[n]] [new] [(image|img)] (text|string) [(with (id|name)|named)] %text% [[and] [with] (content|text|string) %text%]
 ```
 Creates a text to write on an image with the specified ID and optional text.
 <br>To create a new line you can use "\n", or `%nl%` expression from an addon.
@@ -41,7 +41,7 @@ Creates a text to write on an image with the specified ID and optional text.
 
 ## Write Text
 ```hs
-(write|draw) [[(image|img)] (text|string) [(with (id|name)|named)]] %text% (on|to) [(image|img)] %image% [at [location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+(write|draw) [[(image|img)] (text|string) [(with (id|name)|named)]] %text% (on|to) [(image|img)] %image% [at [location] %number%,[ ]%number%] [with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Writes a pre-created text on an image. You can specify the **upper** left corner location of the text to write.
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
@@ -66,30 +66,31 @@ If you don't enter the algorithm or enter it wrong it will use the default one.
 ---
 ## Get Image Part
 ```hs
-(get|extract) part of [(image|img)] %image% (from [location] %number%( and|,) %number% to [location] %number%( and|,) %number%|between locations %number%( and|,) %number% and %number%( and|,) %number%) [and] (store|save) [[the] result] (in|to) [variable] %variable%
+(get|extract) part of [(image|img)] %image% (from [location] %number%,[ ]%number% to [location] %number%,[ ]%number%|between locations %number%,[ ]%number% and %number%,[ ]%number%) [and] (store|save) [[the] result] (in|to) [variable] %variable%
 ```
 Returns a part of the image between specified locations.
 
 ---
 ## Draw Image
 ```hs
-(draw|merge|paste) [(image|img)] %image% (on|with) [image] %image% [at [location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+(draw|merge|paste) [(image|img)] %image% (on|with) [image] %image% [at [location] %number%,[ ]%number%] [with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
-Merges two images. You can specify the **upper** left corner location of the image to paste.
+Pastes the first image on the second image. You can specify the **upper** left corner location of the image to paste.
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 ---
 ## Draw Line
 ```hs
-draw [a] line [(with ((flat|square) (cap|edge[s])))] on [(image|img)] %image% [with width %number%][[( and|,)] [with] [colo[u]r] %object%] (from [location] %number%( and|,) %number% to [location] %number%( and|,) %number%|between locations %number%( and|,) %number% and %number%( and|,) %number%) [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+draw [a] line [(with ((flat|square) (cap|edge[s])))] [with width %number%][[( and|,)] [with] %color%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% (from [location] %number%,[ ]%number% to %number%,[ ]%number%|between locations %number%,[ ]%number% and %number%,[ ]%number%) [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
-Draws a line with specifed color and width on an image. By default, the line edges will be curved. If you want to make it square, enter the ``[(with (flat cap|square edge[s]))]`` part too.
+Draws a line with specified color and width on an image. By default, the line edges will be curved. If you want to make it square, enter the ``[(with (flat cap|square edge[s]))]`` part too.
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 ---
 ## Draw Rectangle
 ```hs
-draw [a] rectangle [(outline [with width %number%])] with width %number%[( and|,)] [with] height %number%[[( and|,)] with [colo[u]r] %color%] on [(image|img)] %image% [at [location] %number%( and|,) %number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+draw [a] rectangle [(outline [with width %number%])] with width %number%[( and|,)] [with] height %number%[[( and|,)] with 
+%color%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% [at [location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Draws a rectangle or only a rectangle outline with specified width, height and color on an image. The location means left top location of the rectangle.
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a rectangle with rounded corners, you can use the [Draw Rounded Rectangle](https://github.com/Blueyescat/imagesk/wiki/Documentation#draw-rounded-rectangle) effect.
@@ -97,7 +98,7 @@ Draws a rectangle or only a rectangle outline with specified width, height and c
 ---
 ## Draw Rounded Rectangle
 ```hs
-draw [a] rounded rectangle [(outline [with width %number%])] with arc width %number%[( and|,)] [with] height %number% with [rectangle] width %number%[( and|,)] [with] height %number%[[( and|,)] with [colo[u]r] %color%] on [(image|img)] %image% [at [location] %number%( and|,) %number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+draw [a] rounded rectangle [(outline [with width %number%])] with arc width %number%[( and|,)] [with] height %number% with [rectangle] width %number%[( and|,)] [with] height %number%[[( and|,)] with %color%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% [at [location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Draws a rectangle or only a rectangle outline, but with rounded corners, with specified arc width, arc height, width, height and color on an image. The location means left top location of the rectangle.
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a rectangle with rounded corners, you can use the [Draw Rounded Rectangle](https://github.com/Blueyescat/imagesk/wiki/Documentation#draw-rounded-rectangle) effect.
@@ -108,6 +109,7 @@ Draws a rectangle or only a rectangle outline, but with rounded corners, with sp
 create an image with width 256 and height 256 with background color black
 draw a rounded rectangle outline with width 8 with arc width 50 and height 100 with rectangle width 128 and height 128 with color white on the image at 64, 64
 draw a rectangle with width 192 and height 64 with color red with opacity 80 on the image at 32, 96
+save the image to "output.png"
 ```
 **Output:** https://i.ibb.co/S36DmjD/image.png
 
@@ -116,7 +118,7 @@ draw a rectangle with width 192 and height 64 with color red with opacity 80 on 
 ---
 ## Draw Oval
 ```hs
-draw [a[n]] oval [(outline [with width %number%])] on [(image|img)] %image% with (width [radius]|vertical radius) %number%[( and|,)] [with] (height [radius]|horizontal radius) %number%[[( and|,)] [with] [colo[u]r] %object%] [at [[center] location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+draw [a[n]] oval [(outline [with width %number%])] with horizontal radius %number%[( and|,)] [with] vertical radius %number%[[( and|,)] [with] %color%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% [at [[center] location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Draws an oval or only an oval outline with specified vertical radius, horizontal radius and color on an image. The location means center location of the oval.
 <br>For example if you make the vertical radius 200 then the width of the oval will ve 400.
@@ -125,7 +127,7 @@ Draws an oval or only an oval outline with specified vertical radius, horizontal
 ---
 ## Draw Circle
 ```hs
-draw [a[n]] circle [(outline [with width %number%])] on [(image|img)] %image% with (radius|width|height) %number%[[( and|,)] [with] [colo[u]r] %color%] [at [[center] location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+draw [a[n]] circle [(outline [with width %number%])] with (radius|size) %number%[[( and|,)] [with] %color%][[( and|,)] with rotation %number% degree[s] [angle] using origin location %number%,[ ]%number%] on [(image|img)] %image% [at [[center] location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Draws an circle or only a circle outline with specified radius and color on an image. The location means center location of the circle.
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
@@ -134,9 +136,9 @@ Draws an circle or only a circle outline with specified radius and color on an i
 ---
 ## Draw Polygon
 ```hs
-draw a polygon [(outline [(with ((flat|square) (cap|(edge|corner)[s])))] [with width %number%])][[( and|,)] with [colo[u]r] %color%] on [(image|img)] %image% ((between|at)|using) ((corners|vertices|vertexes|points)|[(corner|vertice|vertex|point)] locations) %numbers% [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+draw [a] polygon [outline [with ((flat|square) (cap|(edge|corner)[s]))] [with width %number%]][[( and|,)] with %color%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% ((between|at)|using) [(corner|vertice|vertex|point)] locations %numbers% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 
-draw a polygon [(outline [(with ((flat|square) (cap|(edge|corner)[s])))] [with width %number%])][[( and|,)] with [colo[u]r] %color%] on [(image|img)] %image% (with|using) %number% [of] (corners|vertices|vertexes|points) with radius %number%[( and|,) [with] angle %number%] [at [[center] location] %number%( and|,) %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+draw [a] polygon [outline [with (flat|square) (cap|(edge|corner)[s])] [with width %number%]][[( and|,)] with %color%] (with|using) (corners|vertices|vertexes|points) %number% with radius %number%[[( and|,)] [with] angle %number% degree[s]][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% [at [[center] location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 ### First Syntax:
 Draws an polygon or just its outline using specified corner locations and color on an image. 
@@ -146,7 +148,7 @@ Draws an polygon or just its outline using specified corner locations and color 
 <details><summary>Example</summary><p>
  
 ```vb
-draw a polygon outline with width 12 and with color blue on the last created image between corner locations (10 and 10), (512 and 256), (30 and 65) and (30 and 400)
+draw a polygon outline with width 12 with color blue on the last created image using corner locations (10, 10), (512, 256), (30, 65) and (30, 400)
 ```
  
 </p></details>
@@ -159,7 +161,7 @@ Draws an polygon or just its outline using specified vertice count, radius, angl
 <details><summary>Example</summary><p>
  
 ```vb
-draw a polygon outline with width 12 and with color blue on the last created image using 6 vertices with radius 80 at center location 196, 80
+draw a polygon outline with width 12 and with color blue with vertices 6 with radius 80 on the last image at center location 196, 80
 ```
  
 </p></details>
@@ -167,7 +169,7 @@ draw a polygon outline with width 12 and with color blue on the last created ima
 ---
 ## Bucket Fill
 ```hs
-[(flood|bucket)] fill [on] [(image|img)] %image% (with|using) [replace[ment]] [colo[u]r] %color% at [location] %number%( and|,) %number% [with (tolerance %number% [percent]|%number% [percent] tolerance)] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+[(flood|bucket)] fill [on] [(image|img)] %image% at [location] %number%,[ ]%number% (with|using) [replace[ment]] %color% [with tolerance %number% [percent]] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 You should know what is bucket filling already. [Take this as an example.](https://media.discordapp.net/attachments/353198636194332673/437225755034779667/Recursive_Flood_Fill_4_aka.gif) This effect can be very slow, depends on the image.
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
@@ -175,8 +177,8 @@ You should know what is bucket filling already. [Take this as an example.](https
 ---
 ## Make Image Rounded
 ```hs
-make [(image|img)] %image% rounded with arc width %number%[( and|,)] [with] height %number% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
-round [(image|img)] %image% with arc width %number%[( and|,)] [with] height %number% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+make [(image|img)] %image% rounded with arc[h] width %number%[( and|,)] [with] height %number% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+round [(image|img)] %image% with arc[h] width %number%[( and|,)] [with] height %number% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 
 make [(image|img)] %image% (circle|[fully] rounded) [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 [fully] round [(image|img)] %image% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
@@ -213,7 +215,7 @@ upload (image|img) %image% [with ([(format|file)] type|[file] format) %text%] [w
 
 upload [the] [last[ly]] [(created|generated|received|taken)] (image|img) [with ([(format|file)] type|[file] format) %text%] [with (message|embed) %message/text%] to %user/channel% [with %bot/text%]
 ```
-**Requires Vixio support of imagesk, see: [Installing](https://github.com/Blueyescat/imagesk#installing)**
+**Requires [Vixio](https://github.com/iBlitzkriegi/Vixio)**
 
 Uploads an image to a Discord channel. All expressions except `%image%` are related to the Vixio addon. Better than saving the image to a file and uploading it.
 
@@ -223,7 +225,7 @@ Uploads an image to a Discord channel. All expressions except `%image%` are rela
 ```hs
 [the] [last[ly]] [(created|generated|received|taken)] (image|img)
 ```
-Gets the latest created/received image from [Create Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#create-image) or [Get Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#get-image) effects. Can be used for `%image%` expression in all (or many) syntaxes like [Resize Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#resize-image), [Write Text](https://github.com/Blueyescat/imagesk/wiki/Documentation#write-text), [Pixel Color](https://github.com/Blueyescat/imagesk/wiki/Documentation#pixel-color) and [Image Width/Height](https://github.com/Blueyescat/imagesk/wiki/Documentation#image-widthheight)...
+Gets the latest created/received image from [Create Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#create-image) or [Get Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#get-image) effects. Can be used for the `%image%` expression in all (or many) syntaxes like [Resize Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#resize-image), [Write Text](https://github.com/Blueyescat/imagesk/wiki/Documentation#write-text), [Pixel Color](https://github.com/Blueyescat/imagesk/wiki/Documentation#pixel-color) and [Image Width/Height](https://github.com/Blueyescat/imagesk/wiki/Documentation#image-widthheight)...
 
 Can be deleted.
 
@@ -280,8 +282,8 @@ Returns the width or height of an image. You can't set this, you have to use the
 ---
 ## Pixel Color
 ```hs
-[the] [colo[u]r of] pixel [at [location]] %number%( and|,) %number% of %image%
-%image%'[s] [colo[u]r of] pixel [at [location]] %number%( and|,) %number%
+[the] [colo[u]r of] pixel [at [location]] %number%,[ ]%number% of %image%
+%image%'[s] [colo[u]r of] pixel [at [location]] %number%,[ ]%number%
 ```
 Returns the color of a specified pixel on a image, can be set or deleted. Deleting makes it transparent pixel.
 
