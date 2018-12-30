@@ -214,9 +214,9 @@ upload (image|img) %image% [with ([(format|file)] type|[file] format) %text%] [w
 
 upload [the] [last[ly]] [(created|generated|received|taken)] (image|img) [with ([(format|file)] type|[file] format) %text%] [with (message|embed) %message/text%] to %user/channel% [with %bot/text%]
 ```
-**Requires [Vixio](https://github.com/iBlitzkriegi/Vixio)**
+**Requires [Vixio](https://github.com/iBlitzkriegi/Vixio)** addon
 
-Uploads an image to a Discord channel. All expressions except `%image%` are related to the Vixio addon. Better than saving the image to a file and uploading it.
+Uploads an image to a Discord channel. All expressions except `%image%` are related to Vixio. Better than saving the image to a file and uploading it.
 
 <!-- invisible character -->﻿
 # Expressions
