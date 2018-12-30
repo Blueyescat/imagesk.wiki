@@ -1,4 +1,4 @@
-## Rotating Object
+# Rotating Object
 I believe it is easy to understand it from this example:
 ```vb
 create an image with width 256 and height 256 with background color black
@@ -33,7 +33,7 @@ write image text with id "test" on the image at location (128 - {_textWidth} / 2
 
 </p></details>
 
-## Rotation Object with a specified Origin Location
+# Rotating Object with a specified Origin Location
 
 #### 1 - Lets firstly make an image and select our origin location.
 ```vb
