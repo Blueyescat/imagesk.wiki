@@ -44,7 +44,7 @@ Creates a text to write on an image with the specified ID and optional text.
 
 ## Write Text
 ```hs
-(write|draw) [[(image|img)] (text|string) [(with (id|name)|named)]] %text% (on|to) [(image|img)] %image% [at [location] %number%,[ ]%number%] [with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+write [[(image|img)] (text|string) [(with (id|name)|named)]] %text% (on|to) [(image|img)] %image% [at [location] %number%,[ ]%number%] [with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Writes a pre-created text on an image. You can specify the **upper** left corner location of the text to write.
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
