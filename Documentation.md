@@ -263,13 +263,15 @@ Converts an image to base64 string.
 ---
 ## Color
 ```hs
-[(image|img)] colo[u]r %color%[[,] [with] ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency)))]
+[(image|img)] colo[u]r [from] %skript color%[[,] [with] (opacity|transparency) %number% [percent]]
 
-[(image|img)] colo[u]r [from] rgb[ ][(]%number%, %number%, %number%[)][[,] [with] ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency)))]
+[(image|img)] colo[u]r [from] rgb[ ][(]%number%, %number%, %number%[)][[,] [with] (opacity|transparency) %number% [percent]]
 
-%color% with ((opacity|transparency) %number% [percent]|%number% [percent] (opacity|transparency))
+[(image|img)] colo[u]r [from] hex %text%[[,] [with] (opacity|transparency) %number% [percent]]
+
+%skript color% with (opacity|transparency) %number% [percent]
 ```
-Gets image color from input Skript color, RGB or HEX code and with optional opacity.
+Gets image color from input Skript color, RGB or HEX code with optional opacity.
 
 ---
 ## Image Width/Height
