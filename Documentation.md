@@ -205,10 +205,10 @@ Makes mask on an image using another image as the mask. Both images must be in t
 ---
 ## Register Font
 ```hs
-(register|install|load) [new] font [family] [(from|of|at))] [file] %text%
+(register|install|load) [(the|new)] font[s] [famil(y|ies)] [(from|of|at|in)] [[the] (file|folder|directory)] %text%
 ```
-Registers a new font from the specified font file.
-<br>**Note:** The registered font will be unregistered when the server stops. You can put this effect to `on load` event in your script.
+Registers a new font(s) from the specified file or folder.
+<br>**Note:** The registered fonts will be unregistered when the server stops. You can put this effect to `on load` event in your script.
 
 ---
 ## Upload Image to Discord (Vixio)
