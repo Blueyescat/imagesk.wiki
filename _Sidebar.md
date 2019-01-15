@@ -23,6 +23,8 @@
 1. [Upload Image to Discord](https://github.com/Blueyescat/image.sk/wiki/Documentation#upload-image-to-discord-vixio)
 ### Expressions
 1. [Color](https://github.com/Blueyescat/image.sk/wiki/Documentation#color)
+1. [Linear Gradient](https://github.com/Blueyescat/image.sk/wiki/Documentation#linear-gradient)
+1. [Radial Gradient](https://github.com/Blueyescat/image.sk/wiki/Documentation#radial-gradient)
 1. [Last Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#last-image)
 1. [Base64 Encoded Image](https://github.com/Blueyescat/image.sk/wiki/Documentation#base64-encoded-image)
 1. [Image Copy](https://github.com/Blueyescat/image.sk/wiki/Documentation#image-copy)
