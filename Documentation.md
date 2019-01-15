@@ -7,6 +7,7 @@
   horizontal radius %-number%[( and|,)] [with] vertical radius %-number%
   ```
   The width/height and horizontal/vertical order doesn't matter.
+* You can enter a color or a gradient to the **`%paint%`** expresions.
 
 ### How Rotation Works
 You will see rotation in the syntaxes, check this page to see how it works: https://github.com/Blueyescat/imagesk/wiki/Using-Rotation
@@ -14,9 +15,9 @@ You will see rotation in the syntaxes, check this page to see how it works: http
 # Effects
 ## Create Image
 ```hs
-create [a[n]] [new] image with width %number%[( and|,)] [with] height %number%[[( and|,)] [with] b[ack]g[round] %color%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+create [a[n]] [new] image with width %number%[( and|,)] [with] height %number%[[( and|,)] [with] b[ack]g[round] [(paint|gradient)] %paint%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
-Creates an image with specified width, height and background color and stores the image in the given variable.
+Creates an image with specified width, height and background paint and stores the image in the given variable.
 If you don't enter the background color it will create an empty transparent image.
 
 ---
@@ -84,7 +85,7 @@ Pastes the first image on the second image. You can specify the **upper** left c
 ---
 ## Draw Line
 ```hs
-draw [a] line [(with ((flat|square) (cap|edge[s])))] [with width %number%][[( and|,)] [with] %color%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% (from [location] %number%,[ ]%number% to %number%,[ ]%number%|between locations %number%,[ ]%number% and %number%,[ ]%number%) [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+draw [a] line [(with ((flat|square) (cap|edge[s])))] [with width %number%][[( and|,)] [with] [(paint|gradient)] %paint%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% (from [location] %number%,[ ]%number% to %number%,[ ]%number%|between locations %number%,[ ]%number% and %number%,[ ]%number%) [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Draws a line with specified color and width on an image. By default, the line edges will be curved. If you want to make it square, enter the ``[(with (flat cap|square edge[s]))]`` part too.
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
@@ -92,7 +93,7 @@ Draws a line with specified color and width on an image. By default, the line ed
 ---
 ## Draw Rectangle
 ```hs
-draw [a] rectangle [(outline [with width %number%])] with width %number%[( and|,)] [with] height %number%[[( and|,)] with %color%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% [at [location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+draw [a] rectangle [(outline [with width %number%])] with width %number%[( and|,)] [with] height %number%[[( and|,)] [with] [(paint|gradient)] %paint%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% [at [location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Draws a rectangle or only a rectangle outline with specified width, height and color on an image. The location means left top location of the rectangle.
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a rectangle with rounded corners, you can use the [Draw Rounded Rectangle](https://github.com/Blueyescat/imagesk/wiki/Documentation#draw-rounded-rectangle) effect.
@@ -100,7 +101,7 @@ Draws a rectangle or only a rectangle outline with specified width, height and c
 ---
 ## Draw Rounded Rectangle
 ```hs
-draw [a] rounded rectangle [(outline [with width %number%])] with arc width %number%[( and|,)] [with] height %number% with [rectangle] width %number%[( and|,)] [with] height %number%[[( and|,)] with %color%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% [at [location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+draw [a] rounded rectangle [(outline [with width %number%])] with arc width %number%[( and|,)] [with] height %number% with [rectangle] width %number%[( and|,)] [with] height %number%[[( and|,)] [with] [(paint|gradient)] %paint%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% [at [location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Draws a rectangle or only a rectangle outline, but with rounded corners, with specified arc width, arc height, width, height and color on an image. The location means left top location of the rectangle.
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a rectangle with rounded corners, you can use the [Draw Rounded Rectangle](https://github.com/Blueyescat/imagesk/wiki/Documentation#draw-rounded-rectangle) effect.
@@ -120,7 +121,7 @@ save the image to "output.png"
 ---
 ## Draw Oval
 ```hs
-draw [a[n]] oval [(outline [with width %number%])] with horizontal radius %number%[( and|,)] [with] vertical radius %number%[[( and|,)] [with] %color%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% [at [[center] location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+draw [a[n]] oval [(outline [with width %number%])] with horizontal radius %number%[( and|,)] [with] vertical radius %number%[[( and|,)] [with] [(paint|gradient)] %paint%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% [at [[center] location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Draws an oval or only an oval outline with specified vertical radius, horizontal radius and color on an image. The location means center location of the oval.
 <br>For example if you make the vertical radius 200 then the width of the oval will ve 400.
@@ -129,7 +130,7 @@ Draws an oval or only an oval outline with specified vertical radius, horizontal
 ---
 ## Draw Circle
 ```hs
-draw [a[n]] circle [(outline [with width %number%])] with (radius|size) %number%[[( and|,)] [with] %color%][[( and|,)] with rotation %number% degree[s] [angle] using origin location %number%,[ ]%number%] on [(image|img)] %image% [at [[center] location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+draw [a[n]] circle [(outline [with width %number%])] with (radius|size) %number%[[( and|,)] [with] [(paint|gradient)] %paint%][[( and|,)] with rotation %number% degree[s] [angle] using origin location %number%,[ ]%number%] on [(image|img)] %image% [at [[center] location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Draws an circle or only a circle outline with specified radius and color on an image. The location means center location of the circle.
 <br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
@@ -138,9 +139,9 @@ Draws an circle or only a circle outline with specified radius and color on an i
 ---
 ## Draw Polygon
 ```hs
-draw [a] polygon [outline [with ((flat|square) (cap|(edge|corner)[s]))] [with width %number%]][[( and|,)] with %color%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% ((between|at)|using) [(corner|vertice|vertex|point)] locations %numbers% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+draw [a] polygon [outline [with ((flat|square) (cap|(edge|corner)[s]))] [with width %number%]][[( and|,)] [with] [(paint|gradient)] %paint%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% ((between|at)|using) [(corner|vertice|vertex|point)] locations %numbers% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 
-draw [a] polygon [outline [with (flat|square) (cap|(edge|corner)[s])] [with width %number%]][[( and|,)] with %color%] (with|using) (corners|vertices|vertexes|points) %number% with radius %number%[[( and|,)] [with] angle %number% degree[s]][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% [at [[center] location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+draw [a] polygon [outline [with (flat|square) (cap|(edge|corner)[s])] [with width %number%]][[( and|,)] [with] [(paint|gradient)] %paint%] (with|using) (corners|vertices|vertexes|points) %number% with radius %number%[[( and|,)] [with] angle %number% degree[s]][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% [at [[center] location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 ### First Syntax:
 Draws an polygon or just its outline using specified corner locations and color on an image. 
@@ -272,6 +273,21 @@ Converts an image to base64 string.
 %skript color% with (opacity|transparency) %number% [percent]
 ```
 Gets image color from input Skript color, RGB or HEX code with optional opacity.
+
+---
+## Linear Gradient
+```hs
+[a] [new] [((repeating|repeated)|(reflected|reflecting))] linear gradient with %colors%[[(,| and)] [with] (fraction|distribution)s %numbers%] (from [location] %number%,[ ]%number% to %number%,[ ]%number%|between locations %number%,[ ]%number% and %number%,[ ]%number%)
+```
+Creates a new linear gradient with the specified cycle method, colors, fractions and start/end locations. Can be used for the **`%paint%`** expressions. The location means a location in the image, not a location in the used shape (like when drawing a rectangle).
+---
+## Radial Gradient
+```hs
+[a] [new] [(repeating|reflected)] (radial|circular) gradient with %colors%[(,| and)] [with] radius %number%[[(,| and)] [with] (fraction|distribution)s %numbers%] at [center] [location] %number%,[ ]%number% [using (start|focus) location %number%,[ ]%number%]
+
+[a] [new] [(repeating|reflected)] (radial|circular) gradient with %colors%[(,| and)] [with] horizontal radius %number%[( and|,)] [with] vertical radius %number%[[(,| and)] [with] (fraction|distribution)s %numbers%] at [center] [location] %number%,[ ]%number% [using (start|focus) location %number%,[ ]%number%]
+```
+Creates a new radial gradient with the specified cycle method, colors, radius (vertical/horizontal on the second syntax), fractions, center location and focus location. Can be used for the **`%paint%`** expressions. The center location means a location in the image, not a location in the used shape (like when drawing a rectangle).
 
 ---
 ## Image Width/Height
