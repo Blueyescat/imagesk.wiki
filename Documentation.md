@@ -271,8 +271,12 @@ Converts an image to base64 string.
 [(image|img)] colo[u]r [from] hex %text%[[,] [with] (opacity|transparency) %number% [percent]]
 
 %skript color% with (opacity|transparency) %number% [percent]
+
+colo[u]rs %objects%
 ```
 Gets image color from input Skript color, RGB or HEX code with optional opacity.
+
+The last syntax is a helper expression, which allows you to use something like `colors red and "00FF00"` instead of `color red and color "00FF00"`.
 
 ---
 ## Linear Gradient
