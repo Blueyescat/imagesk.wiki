@@ -178,11 +178,84 @@ loop 0, 45, 90, 135, 180, 225, 270 and 315:
     write image text with id "test" on the image at location 300, (256 - {_textHeight}) - 10 with rotation loop-number degree using origin location 256, 256 
     draw line with width 10 with rotation loop-number degree using origin location 256, 256 on the image from location 300, 256 to (300 + {_textWidth}), 256
 ```
-(we used location of the green dot as the origin location)
+(used location of the green dot as the origin location)
 
 ### Preview
 <details><summary>Open Spoiler</summary><p>
 
 ![](https://i.ibb.co/12nWpwb/image.png)
+
+</p></details>
+
+---
+## Example 6 - Using Linear Gradients
+```vb
+on load:
+	create an image with width 500 and height 500 with background color gray
+	
+	set {_gradient} to reflected linear gradient with colors black and white from location 0, 250 to 50, 250
+	draw a rectangle with width 500 and height 250 with paint {_gradient} on the image at location 0, 30
+	
+	set {_gradient} to repeating linear gradient with colors purple, blue and orange from location 30, 30 to 80, 80
+	draw line with width 32 with paint {_gradient} on the image from location 30, 30 to 400, 400
+	
+	set {_gradient} to reflected linear gradient with colors purple, blue and orange from location 30, 70 to 80, 120
+	draw line with width 32 with paint {_gradient} on the image from location 30, 80 to 400, 450
+	
+	set {_gradient} to linear gradient with colors green, purple, blue and orange from location 30, 70 to 80, 120
+	draw line with width 32 with paint {_gradient} on the image from location 30, 130 to 400, 500
+	
+	set {_gradient} to reflected linear gradient with colors red and white from location 0, 250 to 10, 250
+	create a new image text with id "test" with content "Testing Stuff"
+	set paint of text "test" to {_gradient}
+	set size of text "test" to 60 
+	set bold state of text "test" to on
+	write text "test" on the image at location 0, 420
+	
+	save the image to "test.png"
+```
+### Preview
+<details><summary>Open Spoiler</summary><p>
+
+![](https://i.ibb.co/b5vZxb9/image.png)
+
+</p></details>
+
+---
+## Example 7 - Using Radial Gradients
+```vb
+on load:
+	create an image with width 500 and height 500 with background color gray
+	
+	set {_gradient} to reflected radial gradient with colors black and white with radius 30 at location 250, 20
+	draw a rectangle with width 500 and height 250 with paint {_gradient} on the image at location 0, 30
+	
+	set {_gradient} to repeating radial gradient with colors purple, blue and orange with horizontal radius 50 and vertical radius 20 at location 250, 250
+	draw line with width 32 with paint {_gradient} on the image from location 30, 30 to 400, 400
+	
+	set {_gradient} to reflected radial gradient with colors purple, blue and orange with horizontal radius 50 and vertical radius 20 at location 250, 250
+	draw line with width 32 with paint {_gradient} on the image from location 30, 80 to 400, 450
+	
+	set {_gradient} to radial gradient with colors purple, blue and orange with horizontal radius 50 and vertical radius 20 at location 250, 250
+	draw line with width 32 with paint {_gradient} on the image from location 30, 130 to 400, 500
+	
+	create a new image text with id "test" with content "Testing Stuff"
+	set size of text "test" to 79
+	set bold state of text "test" to on
+	set outline width of text "test" to 6
+	set {_textWidth} to width of text "test"
+	set {_textHeight} to height of text "test"
+	set {_gradient} to reflected radial gradient with colors red and white with radius 3 at center location ({_textWidth} / 2), (400 - {_textHeight})
+	set paint of text "test" to {_gradient}
+	set {_gradient} to reflected radial gradient with colors black and dark gray with radius 2 at center location (20 + {_textWidth} / 2), (400 - {_textHeight})
+	set outline paint of text "test" to {_gradient}
+	write text "test" on the image at location 20, 400
+	
+	save the image to "test.png"
+```
+### Preview
+<details><summary>Open Spoiler</summary><p>
+
+![](https://i.ibb.co/7Wz2zVK/image.png)
 
 </p></details>
