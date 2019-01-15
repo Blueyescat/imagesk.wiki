@@ -280,6 +280,9 @@ Gets image color from input Skript color, RGB or HEX code with optional opacity.
 [a] [new] [((repeating|repeated)|(reflected|reflecting))] linear gradient with %colors%[[(,| and)] [with] (fraction|distribution)s %numbers%] (from [location] %number%,[ ]%number% to %number%,[ ]%number%|between locations %number%,[ ]%number% and %number%,[ ]%number%)
 ```
 Creates a new linear gradient with the specified cycle method, colors, fractions and start/end locations. Can be used for the **`%paint%`** expressions. The location means a location in the image, not a location in the used shape (like when drawing a rectangle).
+
+Click [**here**](https://github.com/Blueyescat/imagesk/wiki/Examples#example-6---using-linear-gradients) for an example
+
 ---
 ## Radial Gradient
 ```hs
@@ -288,6 +291,8 @@ Creates a new linear gradient with the specified cycle method, colors, fractions
 [a] [new] [(repeating|reflected)] (radial|circular) gradient with %colors%[(,| and)] [with] horizontal radius %number%[( and|,)] [with] vertical radius %number%[[(,| and)] [with] (fraction|distribution)s %numbers%] at [center] [location] %number%,[ ]%number% [using (start|focus) location %number%,[ ]%number%]
 ```
 Creates a new radial gradient with the specified cycle method, colors, radius (vertical/horizontal on the second syntax), fractions, center location and focus location. Can be used for the **`%paint%`** expressions. The center location means a location in the image, not a location in the used shape (like when drawing a rectangle).
+
+Click [**here**](https://github.com/Blueyescat/imagesk/wiki/Examples#example-7---using-radial-gradients) for an example
 
 ---
 ## Image Width/Height
