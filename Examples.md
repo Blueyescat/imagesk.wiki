@@ -261,7 +261,7 @@ on load:
 <details><summary>Open Spoiler</summary><p>
 
 **Green dot:** Main location
-**Red dot:** Focus location
+<br>**Red dot:** Focus location
 
 ![](https://i.ibb.co/sKZp30L/image.png)
 
