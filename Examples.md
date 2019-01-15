@@ -239,6 +239,9 @@ on load:
 	set {_gradient} to radial gradient with colors purple, blue and orange with horizontal radius 50 and vertical radius 20 at location 250, 250
 	draw line with width 32 with paint {_gradient} on the image from location 30, 130 to 400, 500
 	
+	set {_gradient} to reflected radial gradient with colors pink, blue, orange with radius 30 at location 50, 380 using focus location 60, 400
+	draw a rectangle with width 160 and height 160 with paint {_gradient} on the image at location 0, 300
+
 	create a new image text with id "test" with content "Testing Stuff"
 	set size of text "test" to 79
 	set bold state of text "test" to on
@@ -252,10 +255,14 @@ on load:
 	write text "test" on the image at location 20, 400
 	
 	save the image to "test.png"
+
 ```
 ### Preview
 <details><summary>Open Spoiler</summary><p>
 
-![](https://i.ibb.co/7Wz2zVK/image.png)
+**Green dot:** Main location
+**Red dot:** Focus location
+
+![](https://i.ibb.co/sKZp30L/image.png)
 
 </p></details>
