@@ -190,7 +190,7 @@ round [(image|img)] %image% with arc[h] width %number%[( and|,)] [with] height %
 make [(image|img)] %image% (circle|[fully] rounded) [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 [fully] round [(image|img)] %image% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
-Makes the image rounded. If you want to make the image a circle, the image must be square (See: [Resize Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#resize-image)) and the arc sizes must be the same with the image sizes. **Or you can just use the last two patterns!**
+Makes the image rounded. If you want to make the image a circle, the image must be square (See: [Resize/Scale Image effect](https://github.com/Blueyescat/imagesk/wiki/Documentation#resizescale-image)) and the arc sizes must be the same with the image sizes. **Or you can just use the last two patterns!**
 <br>If you specify a variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 ---
@@ -200,7 +200,7 @@ make mask on [(image|img)] %image% using [(image|img)] %image% [[and] (store|sav
 mask [(image|img)] %image% by [(image|img)] %image% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 make [(image|img)] %image% masked by [(image|img)] %image% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
-Makes mask on an image using another image as the mask. Both images must be in the same size (See: [Resize Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#resize-image)) or the effect won't do anything.
+Makes mask on an image using another image as the mask. Both images must be in the same size (See: [Resize/Scale Image effect](https://github.com/Blueyescat/imagesk/wiki/Documentation#resizescale-image)) or the effect won't do anything.
 <br>If you specify a variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 **How it works:**
@@ -233,7 +233,7 @@ Uploads an image to a Discord channel/user. All expressions except `%image%` are
 ```hs
 [the] [last[ly]] [(created|generated|received|taken)] (image|img)
 ```
-Gets the latest created/received image from [Create Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#create-image) or [Get Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#get-image) effects. Can be used for the `%image%` expression in all (or many) syntaxes like [Resize Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#resize-image), [Write Text](https://github.com/Blueyescat/imagesk/wiki/Documentation#write-text), [Pixel Color](https://github.com/Blueyescat/imagesk/wiki/Documentation#pixel-color) and [Image Width/Height](https://github.com/Blueyescat/imagesk/wiki/Documentation#image-widthheight)...
+Gets the latest created/received image from [Create Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#create-image) or [Get Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#get-image) effects. Can be used for the `%image%` expression in all (or many) syntaxes like [Resize/Scale Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#resizescale-image), [Write Text](https://github.com/Blueyescat/imagesk/wiki/Documentation#write-text), [Pixel Color](https://github.com/Blueyescat/imagesk/wiki/Documentation#pixel-color) and [Image Width/Height](https://github.com/Blueyescat/imagesk/wiki/Documentation#image-widthheight)...
 
 Can be deleted.
 
@@ -311,7 +311,7 @@ Click [**here**](https://github.com/Blueyescat/imagesk/wiki/Examples#example-7--
 [(image|img)] %image%'s (width|height)
 %image%'s [(image|img)] (width|height)
 ```
-Returns the width or height of an image. You can't set this, you have to use the [Resize Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#resize-image) effect so you can specify what algorithm will be used to resize.
+Returns the width or height of an image. You can't set this, you have to use the [Resize/Scale Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#resizescale-image) effect so you can specify what algorithm will be used to resize.
 
 ---
 ## Pixel Color
