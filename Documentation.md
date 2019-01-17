@@ -59,7 +59,7 @@ scale [(image|img)] %image% by width %number% [percent][( and|,)] height %-numbe
 
 scale [(image|img)] %image% by %number% [percent] [(with|using) algorithm %number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
-Resizes an image to specified width and height using the specified algorithm. The scale syntaxes are just to make the resizing easier. Scaling by 20% makes it 80% smaller, Scaling by 130% makes it 30% bigger.
+Resizes an image to specified width and height using the specified algorithm. The scale syntaxes are just to make the resizing easier, using percentages. Scaling by 20% makes it 80% smaller, Scaling by 130% makes it 30% bigger.
 <br>If you specify a variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
 
 **Algorithms:**
