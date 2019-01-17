@@ -51,11 +51,15 @@ Writes a pre-created text on an image. You can specify the **upper** left corner
 <br>If you specify a variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 ---
-## Resize Image
+## Resize/Scale Image
 ```hs
 resize [(image|img)] %image% to [sizes] width %number%[( and|,)] height %number% [(with|using) algorithm %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
+
+scale [(image|img)] %image% by width %number% [percent][( and|,)] height %-number% [percent] [(with|using) algorithm %number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
+
+scale [(image|img)] %image% by %number% [percent] [(with|using) algorithm %number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
-Resizes an image to specified width and height using the specified algorithm.
+Resizes an image to specified width and height using the specified algorithm. The scale syntaxes are just to make the resizing easier. Scaling by 20% makes it 80% smaller, Scaling by 130% makes it 30% bigger.
 <br>If you specify a variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
 
 **Algorithms:**
