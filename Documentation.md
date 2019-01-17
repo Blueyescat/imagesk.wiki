@@ -48,7 +48,7 @@ Creates a text to write on an image with the specified ID and optional text.
 write [[(image|img)] (text|string) [(with (id|name)|named)]] %text% (on|to) [(image|img)] %image% [at [location] %number%,[ ]%number%] [with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Writes a pre-created text on an image. You can specify the **upper** left corner location of the text to write.
-<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
+<br>If you specify a variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 ---
 ## Resize Image
@@ -56,7 +56,7 @@ Writes a pre-created text on an image. You can specify the **upper** left corner
 resize [(image|img)] %image% to [sizes] width %number%[( and|,)] height %number% [(with|using) algorithm %number%] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
 Resizes an image to specified width and height using the specified algorithm.
-<br>If you enter the variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
+<br>If you specify a variable, it will store the result in the variable. If you don't, you must enter a variable to the first expression then it will set that variable.
 
 **Algorithms:**
 <br>**1:** Use the Area Averaging image scaling algorithm.
@@ -80,7 +80,7 @@ Returns a part of the image between specified locations.
 (draw|merge|paste) [(image|img)] %image% (on|with) [image] %image% [at [location] %number%,[ ]%number%] [with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] [[and] (store|save) [[the] result] (in|to) [variable] %variable%]
 ```
 Pastes the first image on the second image. You can specify the **upper** left corner location of the image to paste.
-<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
+<br>If you specify a variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 ---
 ## Draw Line
@@ -88,7 +88,7 @@ Pastes the first image on the second image. You can specify the **upper** left c
 draw [a] line [(with ((flat|square) (cap|edge[s])))] [with width %number%][[( and|,)] [with] [(paint|gradient)] %paint%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% (from [location] %number%,[ ]%number% to %number%,[ ]%number%|between locations %number%,[ ]%number% and %number%,[ ]%number%) [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Draws a line with specified color and width on an image. By default, the line edges will be curved. If you want to make it square, enter the ``[(with (flat cap|square edge[s]))]`` part too.
-<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
+<br>If you specify a variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 ---
 ## Draw Rectangle
@@ -96,7 +96,7 @@ Draws a line with specified color and width on an image. By default, the line ed
 draw [a] rectangle [(outline [with width %number%])] with width %number%[( and|,)] [with] height %number%[[( and|,)] [with] [(paint|gradient)] %paint%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% [at [location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Draws a rectangle or only a rectangle outline with specified width, height and color on an image. The location means left top location of the rectangle.
-<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a rectangle with rounded corners, you can use the [Draw Rounded Rectangle](https://github.com/Blueyescat/imagesk/wiki/Documentation#draw-rounded-rectangle) effect.
+<br>If you specify a variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a rectangle with rounded corners, you can use the [Draw Rounded Rectangle](https://github.com/Blueyescat/imagesk/wiki/Documentation#draw-rounded-rectangle) effect.
 
 ---
 ## Draw Rounded Rectangle
@@ -104,7 +104,7 @@ Draws a rectangle or only a rectangle outline with specified width, height and c
 draw [a] rounded rectangle [(outline [with width %number%])] with arc width %number%[( and|,)] [with] height %number% with [rectangle] width %number%[( and|,)] [with] height %number%[[( and|,)] [with] [(paint|gradient)] %paint%][[( and|,)] with rotation %number% degree[s] [angle] [using origin location %number%,[ ]%number%]] on [(image|img)] %image% [at [location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Draws a rectangle or only a rectangle outline, but with rounded corners, with specified arc width, arc height, width, height and color on an image. The location means left top location of the rectangle.
-<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a rectangle with rounded corners, you can use the [Draw Rounded Rectangle](https://github.com/Blueyescat/imagesk/wiki/Documentation#draw-rounded-rectangle) effect.
+<br>If you specify a variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a rectangle with rounded corners, you can use the [Draw Rounded Rectangle](https://github.com/Blueyescat/imagesk/wiki/Documentation#draw-rounded-rectangle) effect.
 
 <details><summary>Examples</summary><p>
  
@@ -125,7 +125,7 @@ draw [a[n]] (oval|ellipse) [(outline [with width %number%])] with horizontal rad
 ```
 Draws an oval or only an oval outline with specified vertical radius, horizontal radius and color on an image. The location means center location of the oval.
 <br>For example if you make the vertical radius 200 then the width of the oval will ve 400.
-<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a circle, you can use the [Draw Circle](https://github.com/Blueyescat/imagesk/wiki/Documentation#draw-circle) effect or make the width and height the same.
+<br>If you specify a variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.<br>If you want to draw a circle, you can use the [Draw Circle](https://github.com/Blueyescat/imagesk/wiki/Documentation#draw-circle) effect or make the width and height the same.
 
 ---
 ## Draw Circle
@@ -133,7 +133,7 @@ Draws an oval or only an oval outline with specified vertical radius, horizontal
 draw [a[n]] circle [(outline [with width %number%])] with (radius|size) %number%[[( and|,)] [with] [(paint|gradient)] %paint%][[( and|,)] with rotation %number% degree[s] [angle] using origin location %number%,[ ]%number%] on [(image|img)] %image% [at [[center] location] %number%,[ ]%number%] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Draws an circle or only a circle outline with specified radius and color on an image. The location means center location of the circle.
-<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
+<br>If you specify a variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 <br>If you want to draw a circle, you can just make the width and height the same.
 
 ---
@@ -146,7 +146,7 @@ draw [a] polygon [outline [with (flat|square) (cap|(edge|corner)[s])] [with widt
 ### First Syntax:
 Draws an polygon or just its outline using specified corner locations and color on an image. 
 <br>**Note:** Input corner locations will be seperated two by two, for example if you enter **`5, 10, 15, 20, 25, 30`* this will make the polygon corners **`5, 10`**, **`15, 20`** and **`25, 30`**. Yeah, the syntax might look confusing. You can use brackets to make the syntax look better. Example: **`(5 and 10), (15 and 20) and (25 and 30)`**
-<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
+<br>If you specify a variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 <details><summary>Example</summary><p>
  
@@ -159,7 +159,7 @@ draw a polygon outline with width 12 with color blue on the last created image u
 ### Second Syntax:
 Draws an polygon or just its outline using specified vertice count, radius, angle, color and center location on an image.
 <br>The angle is 180 by default. Thanks to [@bi0qaw](https://github.com/bi0qaw) for the algorithm of this auto polygon generator.
-<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
+<br>If you specify a variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 <details><summary>Example</summary><p>
  
@@ -175,7 +175,7 @@ draw a polygon outline with width 12 and with color blue with vertices 6 with ra
 [(flood|bucket)] fill [on] [(image|img)] %image% at [location] %number%,[ ]%number% (with|using) [replace[ment]] %color% [with tolerance %number% [percent]] [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 You should know what is bucket filling already. [Take this as an example.](https://media.discordapp.net/attachments/353198636194332673/437225755034779667/Recursive_Flood_Fill_4_aka.gif) This effect can be very slow, depends on the image.
-<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
+<br>If you specify a variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 ---
 ## Make Image Rounded
@@ -187,7 +187,7 @@ make [(image|img)] %image% (circle|[fully] rounded) [[and] (store|save) ([[the] 
 [fully] round [(image|img)] %image% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Makes the image rounded. If you want to make the image a circle, the image must be square (See: [Resize Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#resize-image)) and the arc sizes must be the same with the image sizes. **Or you can just use the last two patterns!**
-<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
+<br>If you specify a variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 ---
 ## Make Mask
@@ -197,7 +197,7 @@ mask [(image|img)] %image% by [(image|img)] %image% [[and] (store|save) ([[the] 
 make [(image|img)] %image% masked by [(image|img)] %image% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
 Makes mask on an image using another image as the mask. Both images must be in the same size (See: [Resize Image](https://github.com/Blueyescat/imagesk/wiki/Documentation#resize-image)) or the effect won't do anything.
-<br>If you enter the variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
+<br>If you specify a variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 **How it works:**
 
@@ -214,13 +214,14 @@ Registers a new font(s) from the specified file or folder.
 ---
 ## Upload Image to Discord (Vixio)
 ```hs
-upload (image|img) %image% [with ([(format|file)] type|[file] format) %text%] [with (message|embed) %message/text%] to %user/channel% [with %bot/text%]
+upload (image|img) %image% [with ([(format|file)] type|[file] format) %text%] [with (message|embed) %message/text%] to %user/channel% [with %bot/text%] [and store (it|the message) in %variable%]
 
-upload [the] [last[ly]] [(created|generated|received|taken)] (image|img) [with ([(format|file)] type|[file] format) %text%] [with (message|embed) %message/text%] to %user/channel% [with %bot/text%]
+upload [the] [last[ly]] [(created|generated|received|taken)] (image|img) [with ([(format|file)] type|[file] format) %text%] [with (message|embed) %message/text%] to %user/channel% [with %bot/text%] [and store (it|the message) in %variable%]
 ```
 **Requires [Vixio](https://github.com/iBlitzkriegi/Vixio)**
 
 Uploads an image to a Discord channel/user. All expressions except `%image%` are related to Vixio. Better than saving the image to a file and uploading it.
+<br>If you specify a variable, it will store the sent message in that variable.
 
 <!-- invisible character -->﻿
 # Expressions
