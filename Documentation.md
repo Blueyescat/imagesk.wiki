@@ -200,7 +200,7 @@ make mask on [(image|img)] %image% using [(image|img)] %image% [[and] (store|sav
 mask [(image|img)] %image% by [(image|img)] %image% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 make [(image|img)] %image% masked by [(image|img)] %image% [[and] (store|save) ([[the] result]|it) (in|to) [variable] %variable%]
 ```
-Makes mask on an image using another image as the mask. Both images must be in the same size (See: [Resize/Scale Image effect](https://github.com/Blueyescat/imagesk/wiki/Documentation#resizescale-image)) or the effect won't do anything.
+Makes mask on an image using another image as the mask. **Both images must be in the same size** (See: [Resize/Scale Image effect](https://github.com/Blueyescat/imagesk/wiki/Documentation#resizescale-image)) or the effect won't do anything.
 <br>If you specify a variable, it will store the result in that variable. If you don't, it will edit the image in the first expression.
 
 **How it works:**
