@@ -21,6 +21,7 @@
 1. [Make Mask](https://github.com/Blueyescat/image.sk/wiki/Documentation#make-mask)
 1. [Register Font](https://github.com/Blueyescat/image.sk/wiki/Documentation#register-font)
 1. [Upload Image to Discord](https://github.com/Blueyescat/image.sk/wiki/Documentation#upload-image-to-discord-vixio)
+1. [Create Discord Emote](https://github.com/Blueyescat/imagesk/wiki/Documentation#create-discord-emote-vixio)
 ### Expressions
 1. [Color](https://github.com/Blueyescat/image.sk/wiki/Documentation#color)
 1. [Linear Gradient](https://github.com/Blueyescat/image.sk/wiki/Documentation#linear-gradient)
