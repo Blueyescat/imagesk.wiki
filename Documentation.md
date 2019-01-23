@@ -226,8 +226,8 @@ upload [the] [last[ly]] [(created|generated|received|taken)] (image|img) [with (
 
 Uploads an image to a Discord channel/user. All expressions except `%image%` and `%variable%` are related to Vixio. Better than saving the image to a file and uploading it.
 <br>If you specify a variable, it will store the sent message in that variable.
----
 
+---
 ## Create Discord Emote (Vixio)
 ```hs
 create [a[n]] [new] (emote|emoji) (using|from|with) [(image|img)] %image% [with ([(format|file)] type|[file] format) %text%] (named|with [the] name) %text% [in %guild%] [with %bot/string%]
