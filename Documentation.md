@@ -224,8 +224,17 @@ upload [the] [last[ly]] [(created|generated|received|taken)] (image|img) [with (
 ```
 **Requires [Vixio](https://github.com/iBlitzkriegi/Vixio)**
 
-Uploads an image to a Discord channel/user. All expressions except `%image%` are related to Vixio. Better than saving the image to a file and uploading it.
+Uploads an image to a Discord channel/user. All expressions except `%image%` and `%variable%` are related to Vixio. Better than saving the image to a file and uploading it.
 <br>If you specify a variable, it will store the sent message in that variable.
+---
+
+## Create Discord Emote (Vixio)
+```hs
+create [a[n]] [new] (emote|emoji) (using|from|with) [(image|img)] %image% [with ([(format|file)] type|[file] format) %text%] (named|with [the] name) %text% [in %guild%] [with %bot/string%]
+```
+**Requires [Vixio](https://github.com/iBlitzkriegi/Vixio)**
+
+Creates an emote in a Discord server using an image. All expressions except `%image%` are related to Vixio.
 
 <!-- invisible character -->﻿
 # Expressions
