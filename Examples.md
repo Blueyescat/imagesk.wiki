@@ -15,6 +15,8 @@ Gets an image from an URL and resizes it to half-sizes using two different algor
 
 ---
 ## Example 2 - Meme Generator
+:warning: This seems to be problematic
+
 This code also registers a custom effect for generate meme code, because custom effects supports delay.
 <br>It will register Impact font from the specified file in line 2. It is `impact.ttf` file in `fonts` folder in the server folder. The font will be unregistered when the server stops. If you are sure about that Impact font is already installed in the system, you can remove the register font code if you want.
 <br>The algorithm supports new lines. So it will create the 2nd line if the text is too long, also will make the text smaller automatically.
