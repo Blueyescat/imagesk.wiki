@@ -7,7 +7,7 @@
   horizontal radius %-number%[( and|,)] [with] vertical radius %-number%
   ```
   The width/height and horizontal/vertical order doesn't matter.
-* You can enter a color or a gradient to the **`%paint%`** expresions.
+* You can enter a color or a gradient to the **`%paint%`** expressions.
 
 ### How Rotation Works
 You will see rotation in the syntaxes, check this page to see how it works: https://github.com/Blueyescat/imagesk/wiki/Using-Rotation
